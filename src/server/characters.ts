@@ -9,7 +9,7 @@ import { character } from '#/db/schema.ts'
 import { accountGroups, claim, nameStatus, trackingGroups } from '#/groups/groups.ts'
 import { editorRole, loadWaiting } from '#/progress/write.ts'
 
-/** The signed-in account, its characters and its groups (see accountGroups), or null when signed out. */
+/** The signed-in account, whether it is an admin, its characters and its groups (see accountGroups), or null when signed out. */
 export const getMe = createServerFn().handler(async () => {
   const user = await currentUser()
   if (!user) return null
@@ -17,7 +17,12 @@ export const getMe = createServerFn().handler(async () => {
     db.select({ id: character.id, name: character.name }).from(character).where(eq(character.userId, user.id)),
     accountGroups(db, user.id),
   ])
-  return { email: user.email, characters: characters.map((c) => ({ ...c, slug: nameSlug(c.name) })), groups }
+  return {
+    email: user.email,
+    isAdmin: user.isAdmin,
+    characters: characters.map((c) => ({ ...c, slug: nameSlug(c.name) })),
+    groups,
+  }
 })
 
 export type ClaimResult = { ok: true; slug: string } | { ok: false; error: 'signed-out' | 'taken' }

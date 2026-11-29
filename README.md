@@ -36,6 +36,14 @@ Secrets are set once on the Worker with `pnpm wrangler secret put` for `BETTER_A
 
 Sign-in is behind [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/). The widget's site key is in `src/components/Turnstile.tsx` and its secret key is `TURNSTILE_SECRET_KEY`. Local dev uses Cloudflare's test keys, which always pass.
 
+## Admin
+
+`/admin` lists accounts, characters, groups and usage totals for accounts with `is_admin` set. Everyone else gets a 404. Grant it in production with:
+
+```bash
+pnpm wrangler d1 execute insanereaper --remote --command "UPDATE user SET is_admin = 1 WHERE email = 'you@example.com'"
+```
+
 ## Credits
 
 Boss, drop and achievement data comes from the [RuneScape Wiki](https://runescape.wiki) under CC BY-NC-SA 3.0. Game images are Jagex's. Not affiliated with Jagex.

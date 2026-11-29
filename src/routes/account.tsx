@@ -31,6 +31,11 @@ function Account() {
       <main className="mx-auto flex max-w-[640px] flex-col gap-5 px-4 py-10 sm:px-8">
         <h1 className="m-0 font-extrabold text-[26px]">Account</h1>
         <p className="m-0 text-muted">Signed in as {me.email}</p>
+        {me.isAdmin && (
+          <Link to="/admin" className="self-start font-semibold">
+            Admin
+          </Link>
+        )}
         <section className="flex flex-col">
           <h2 className="mt-0 mb-2 font-bold text-base">Characters</h2>
           {me.characters.map((c) => (

@@ -13,6 +13,8 @@ export const authOptions = {
       '/sign-in/email-otp': { window: 600, max: 10 },
     },
   },
+  // `isAdmin` opens /admin. It is set by hand in D1, and better-auth refuses it from sign-up and update-user.
+  user: { additionalFields: { isAdmin: { type: 'boolean', defaultValue: false, input: false } } },
   // Sessions last 90 days and renew once a day while in use, so regular players stay signed in.
   session: { expiresIn: 90 * 24 * 60 * 60, updateAge: 24 * 60 * 60 },
   advanced: { ipAddress: { ipAddressHeaders: ['cf-connecting-ip'] } },
