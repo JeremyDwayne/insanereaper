@@ -9,7 +9,7 @@ describe('CharacterName', () => {
   })
 
   it('rejects empty, long, punctuated, or reserved names', () => {
-    for (const bad of ['', 'ThirteenChars', "Kree'arra", 'a.b', 'Account', 'api']) {
+    for (const bad of ['', 'ThirteenChars', "Kree'arra", 'a.b', 'Account', 'api', 'Admin']) {
       expect(CharacterName(bad)).toBeInstanceOf(type.errors)
     }
   })

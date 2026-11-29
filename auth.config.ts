@@ -1,4 +1,5 @@
-// Used only by `pnpm auth:schema` to generate better-auth's tables into src/db/auth-schema.ts.
+// Used only by the auth CLI, which writes better-auth's tables:
+// pnpm exec auth generate --config auth.config.ts --output src/db/auth-schema.ts
 import { betterAuth } from 'better-auth'
 import { drizzleAdapter } from 'better-auth/adapters/drizzle'
 import { emailOTP } from 'better-auth/plugins'

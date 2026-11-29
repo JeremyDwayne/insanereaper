@@ -1,7 +1,7 @@
 import { type } from 'arktype'
 
 /** Site paths that a profile at /<name> would shadow. */
-const RESERVED = new Set(['account', 'api', 'login', 'signed in', 'start'])
+const RESERVED = new Set(['account', 'admin', 'api', 'login', 'signed in', 'start'])
 
 /** A RuneScape display name: 1 to 12 letters, digits, spaces, hyphens or underscores, and not a site path. */
 export const CharacterName = type('string.trim')
