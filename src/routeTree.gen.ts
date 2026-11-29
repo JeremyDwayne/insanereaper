@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CharacterRouteImport } from './routes/$character'
 import { Route as AccountRouteImport } from './routes/account'
+import { Route as AdminRouteImport } from './routes/admin'
 import { Route as SignedInRouteImport } from './routes/signed-in'
 import { Route as StartRouteImport } from './routes/start'
 import { Route as GroupsGroupRouteImport } from './routes/groups/$group'
@@ -31,6 +32,11 @@ const CharacterRoute = CharacterRouteImport.update({
 const AccountRoute = AccountRouteImport.update({
   id: '/account',
   path: '/account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SignedInRoute = SignedInRouteImport.update({
@@ -63,6 +69,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$character': typeof CharacterRoute
   '/account': typeof AccountRoute
+  '/admin': typeof AdminRoute
   '/signed-in': typeof SignedInRoute
   '/start': typeof StartRoute
   '/groups/$group': typeof GroupsGroupRoute
@@ -73,6 +80,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$character': typeof CharacterRoute
   '/account': typeof AccountRoute
+  '/admin': typeof AdminRoute
   '/signed-in': typeof SignedInRoute
   '/start': typeof StartRoute
   '/groups/$group': typeof GroupsGroupRoute
@@ -84,6 +92,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$character': typeof CharacterRoute
   '/account': typeof AccountRoute
+  '/admin': typeof AdminRoute
   '/signed-in': typeof SignedInRoute
   '/start': typeof StartRoute
   '/groups/$group': typeof GroupsGroupRoute
@@ -96,6 +105,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$character'
     | '/account'
+    | '/admin'
     | '/signed-in'
     | '/start'
     | '/groups/$group'
@@ -106,6 +116,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$character'
     | '/account'
+    | '/admin'
     | '/signed-in'
     | '/start'
     | '/groups/$group'
@@ -116,6 +127,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$character'
     | '/account'
+    | '/admin'
     | '/signed-in'
     | '/start'
     | '/groups/$group'
@@ -127,6 +139,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CharacterRoute: typeof CharacterRoute
   AccountRoute: typeof AccountRoute
+  AdminRoute: typeof AdminRoute
   SignedInRoute: typeof SignedInRoute
   StartRoute: typeof StartRoute
   GroupsGroupRoute: typeof GroupsGroupRoute
@@ -155,6 +168,13 @@ declare module '@tanstack/react-router' {
       path: '/account'
       fullPath: '/account'
       preLoaderRoute: typeof AccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/signed-in': {
@@ -199,6 +219,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CharacterRoute: CharacterRoute,
   AccountRoute: AccountRoute,
+  AdminRoute: AdminRoute,
   SignedInRoute: SignedInRoute,
   StartRoute: StartRoute,
   GroupsGroupRoute: GroupsGroupRoute,

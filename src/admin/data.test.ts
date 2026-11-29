@@ -13,7 +13,8 @@ import {
   user,
 } from '#/db/schema.ts'
 import { testDb } from '#/db/test-db.ts'
-import { type AdminData, adminData, DAY, HOUR } from './data.ts'
+import { type AdminData, adminData } from './data.ts'
+import { DAY, HOUR } from './days.ts'
 
 const now = Date.UTC(2026, 10, 29, 12)
 const ago = (ms: number) => new Date(now - ms)

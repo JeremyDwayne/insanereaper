@@ -77,3 +77,8 @@
 .segmented {
   background-image: repeating-linear-gradient(90deg, transparent 0 9px, var(--bg) 9px 10px);
 }
+
+/* The same for upright bars, such as the admin page's achievements per day. */
+.segmented-up {
+  background-image: repeating-linear-gradient(0deg, transparent 0 5px, var(--bg) 5px 6px);
+}

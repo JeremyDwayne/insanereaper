@@ -13,12 +13,7 @@ import {
   taskProgress,
   user,
 } from '#/db/schema.ts'
-
-export const HOUR = 60 * 60 * 1000
-export const DAY = 24 * HOUR
-
-/** Days the activity charts show. */
-export const CHART_DAYS = 30
+import { CHART_DAYS, DAY, HOUR } from './days.ts'
 
 /**
  * Everything the admin page shows, as of `now`: accounts newest first with their characters and the groups they
