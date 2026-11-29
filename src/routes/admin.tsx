@@ -197,7 +197,7 @@ function Totals({ data }: { data: AdminData }) {
       [
         ['All', t.characters],
         ['Claimed', t.claimed],
-        ['Only in groups', t.characters - t.claimed],
+        ['Not claimed', t.characters - t.claimed],
       ],
     ],
     [
