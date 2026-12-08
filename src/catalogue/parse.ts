@@ -15,9 +15,6 @@ export type RawLog = {
 /** A task row before validation; `tier` is checked when the catalogue is built. */
 export type RawTask = Omit<Task, 'bossId' | 'logId' | 'tier' | 'requires'> & { tier: string }
 
-/** Matches the description of a task that must be done in one kill with every task its wiki page lists. */
-export const LISTS_ACHIEVEMENTS = /listed achievements/
-
 /** Lower-case, accent-free, hyphenated id: "Kree'arra" becomes "kreearra". */
 export function slug(name: string): string {
   return name
@@ -120,7 +117,7 @@ export type CatalogueInput = {
 
 /**
  * Joins the parsed pages into a validated catalogue. Throws on a subcategory with no log, and on a
- * task that says it lists achievements when none of its page's titles is a task.
+ * task in `requirements` when none of its page's titles is a task.
  */
 export function buildCatalogue(input: CatalogueInput): Catalogue {
   const items = new Map<string, Item>()
@@ -192,8 +189,8 @@ export function buildCatalogue(input: CatalogueInput): Catalogue {
   const tasks = input.tasks.map((task) => {
     const boss = bossOf.get(task.subcategory)
     const requires = (input.requirements.get(task.id) ?? []).flatMap((page) => idByPage.get(page) ?? [])
-    if (!requires.length && LISTS_ACHIEVEMENTS.test(task.description))
-      throw new Error(`No listed achievements found for "${task.name}"`)
+    if (!requires.length && input.requirements.has(task.id))
+      throw new Error(`No listed achievements found on the wiki page of "${task.name}"`)
     return { ...task, bossId: boss?.id ?? '', logId: boss?.logId ?? '', requires }
   })
 

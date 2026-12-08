@@ -118,18 +118,14 @@ describe('buildCatalogue', () => {
     ).toThrow('Subcategories with no boss log: Astellarn, Har-Aken')
   })
 
-  it('turns the page titles a task lists into task ids, and fails when a listing task has none', () => {
-    const task = (id: string, description = '') => ({ ...tasks[0], id, name: id, page: `Page ${id}`, description })
-    const input = {
-      logs,
-      pets,
-      tasks: [task('1', 'Defeat Nex while completing the listed achievements.'), task('2'), task('3')],
-      pageImages: new Map(),
-      aliases: new Map(),
-    }
+  it('turns the page titles a task lists into task ids, and fails when its page names no task', () => {
+    const task = (id: string) => ({ ...tasks[0], id, name: id, page: `Page ${id}` })
+    const input = { logs, pets, tasks: [task('1'), task('2'), task('3')], pageImages: new Map(), aliases: new Map() }
     const listed = buildCatalogue({ ...input, requirements: new Map([['1', ['Page 3', 'Nex', 'Page 2']]]) })
     expect(listed.tasks.map((t) => t.requires)).toEqual([['3', '2'], [], []])
-    expect(() => buildCatalogue({ ...input, requirements })).toThrow('No listed achievements found for "1"')
+    expect(() => buildCatalogue({ ...input, requirements: new Map([['1', ['Nex']]]) })).toThrow(
+      'No listed achievements found on the wiki page of "1"',
+    )
   })
 })
 

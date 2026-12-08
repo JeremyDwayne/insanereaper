@@ -10,7 +10,6 @@ import { type } from 'arktype'
 import {
   buildCatalogue,
   cleanAliases,
-  LISTS_ACHIEVEMENTS,
   parseLogs,
   parsePets,
   parseRequirements,
@@ -104,14 +103,21 @@ const logs = parseLogs(logsHtml)
 const pets = parsePets(petsHtml)
 const tasks = parseTasks(tasksHtml)
 
-// Tasks that list other tasks name them on their own wiki page.
-const listing = tasks.filter((t) => t.page && LISTS_ACHIEVEMENTS.test(t.description))
+// A task that must be done in one kill with other tasks names them on its own wiki page.
+const listing = tasks.filter((t) => /listed achievements/.test(t.description))
 const requirements = new Map<string, string[]>()
-for (let i = 0; i < listing.length; i += 8) {
+const paged = listing.filter((t) => t.page)
+for (let i = 0; i < paged.length; i += 8) {
   await Promise.all(
-    listing.slice(i, i + 8).map(async (t) => requirements.set(t.id, parseRequirements(await pageHtml(t.page)))),
+    paged.slice(i, i + 8).map(async (t) => requirements.set(t.id, parseRequirements(await pageHtml(t.page)))),
   )
 }
+// A red link's title ends with this, and a task behind one has no page to match.
+const redLinks = [
+  ...listing.filter((t) => !t.page).map((t) => t.name),
+  ...[...requirements.values()].flat().filter((title) => title.endsWith('(page does not exist)')),
+]
+if (redLinks.length) console.warn(`Listed achievements left out until the wiki has these pages: ${redLinks.join(', ')}`)
 
 // Subcategories that split a shared log get their own boss page and image.
 const splitPages = [...new Set(tasks.map((t) => t.subcategory))]
