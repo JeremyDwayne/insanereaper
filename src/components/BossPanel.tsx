@@ -429,7 +429,7 @@ export function TaskTile({ task, done, edit, label }: TaskTileProps) {
       <strong className="block text-[13px] leading-tight">{task.name}</strong>
       <span className="flex gap-2 text-muted text-xs">
         {label ?? `${task.points} pts`}
-        {task.requires.length > 0 && <span>{task.requires.length} listed</span>}
+        {task.requires.length > 0 && <span className="whitespace-nowrap">{task.requires.length} listed</span>}
         <TaskWiki task={task} />
       </span>
     </span>
