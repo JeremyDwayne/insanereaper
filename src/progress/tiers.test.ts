@@ -14,6 +14,7 @@ const task = (id: string, tier: Tier): Task => ({
   tier,
   points: POINTS[tier],
   members: true,
+  requires: [],
 })
 
 describe('tierOrder', () => {

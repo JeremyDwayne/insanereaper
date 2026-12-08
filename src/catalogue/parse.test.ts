@@ -1,11 +1,21 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { buildCatalogue, cleanAliases, gameOrder, parseLogs, parsePets, parseTasks, slug } from './parse.ts'
+import {
+  buildCatalogue,
+  cleanAliases,
+  gameOrder,
+  parseLogs,
+  parsePets,
+  parseRequirements,
+  parseTasks,
+  slug,
+} from './parse.ts'
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8')
 const logs = parseLogs(fixture('boss-collection-log.html'))
 const pets = parsePets(fixture('boss-pets.html'))
 const tasks = parseTasks(fixture('combat-mastery.html'))
+const requirements = new Map<string, string[]>()
 
 describe('parseLogs', () => {
   it('reads each log with its title, boss page, and items', () => {
@@ -46,9 +56,27 @@ describe('parseTasks', () => {
   })
 })
 
+describe('parseRequirements', () => {
+  it('reads the listed tasks from the page table, not the infobox', () => {
+    expect(parseRequirements(fixture('achievement-requirements.html'))).toEqual([
+      'Long-Distance Relationship',
+      'Live and Let Grow',
+      'Blood Eruption Preservation Society',
+      'The Last Drop',
+    ])
+  })
+})
+
 describe('buildCatalogue', () => {
   const nexTasks = tasks.filter((t) => t.subcategory === 'Nex')
-  const catalogue = buildCatalogue({ logs, pets, tasks: nexTasks, pageImages: new Map(), aliases: new Map() })
+  const catalogue = buildCatalogue({
+    logs,
+    pets,
+    tasks: nexTasks,
+    pageImages: new Map(),
+    aliases: new Map(),
+    requirements,
+  })
 
   it('keeps one item for a drop shared by several logs', () => {
     const shard = catalogue.items.filter((i) => i.name === 'Godsword shard 1')
@@ -72,6 +100,7 @@ describe('buildCatalogue', () => {
       tasks: [task('1', 'Seiryu'), task('2', 'Masuta'), task('3', 'Nex')],
       pageImages: new Map([['Seiryu', '/images/Seiryu.png']]),
       aliases: new Map(),
+      requirements,
     })
     expect(split.bosses.map((b) => [b.id, b.logId, b.wikiImage])).toEqual([
       ['kreearra', 'kreearra', ''],
@@ -84,8 +113,18 @@ describe('buildCatalogue', () => {
   })
 
   it('fails on a subcategory with no log', () => {
-    expect(() => buildCatalogue({ logs, pets, tasks, pageImages: new Map(), aliases: new Map() })).toThrow(
-      'Subcategories with no boss log: Astellarn, Har-Aken',
+    expect(() =>
+      buildCatalogue({ logs, pets, tasks, pageImages: new Map(), aliases: new Map(), requirements }),
+    ).toThrow('Subcategories with no boss log: Astellarn, Har-Aken')
+  })
+
+  it('turns the page titles a task lists into task ids, and fails when its page names no task', () => {
+    const task = (id: string) => ({ ...tasks[0], id, name: id, page: `Page ${id}` })
+    const input = { logs, pets, tasks: [task('1'), task('2'), task('3')], pageImages: new Map(), aliases: new Map() }
+    const listed = buildCatalogue({ ...input, requirements: new Map([['1', ['Page 3', 'Nex', 'Page 2']]]) })
+    expect(listed.tasks.map((t) => t.requires)).toEqual([['3', '2'], [], []])
+    expect(() => buildCatalogue({ ...input, requirements: new Map([['1', ['Nex']]]) })).toThrow(
+      'No listed achievements found on the wiki page of "1"',
     )
   })
 })

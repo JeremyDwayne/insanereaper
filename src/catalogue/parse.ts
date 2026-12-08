@@ -13,7 +13,7 @@ export type RawLog = {
 }
 
 /** A task row before validation; `tier` is checked when the catalogue is built. */
-export type RawTask = Omit<Task, 'bossId' | 'logId' | 'tier'> & { tier: string }
+export type RawTask = Omit<Task, 'bossId' | 'logId' | 'tier' | 'requires'> & { tier: string }
 
 /** Lower-case, accent-free, hyphenated id: "Kree'arra" becomes "kreearra". */
 export function slug(name: string): string {
@@ -96,6 +96,13 @@ export function parseTasks(html: string): RawTask[] {
   })
 }
 
+/** A task's wiki page: the page title linked first in each table row, which names a listed task. */
+export function parseRequirements(html: string): string[] {
+  return parse(html)
+    .querySelectorAll('table.wikitable tr')
+    .flatMap((tr) => tr.querySelector('td')?.querySelector('a')?.getAttribute('title') ?? [])
+}
+
 export type CatalogueInput = {
   logs: RawLog[]
   pets: Set<string>
@@ -104,9 +111,14 @@ export type CatalogueInput = {
   pageImages: Map<string, string>
   /** Wiki redirect names, keyed by boss page or item name. */
   aliases: Map<string, string[]>
+  /** Page titles from parseRequirements, keyed by the id of the task whose page lists them. */
+  requirements: Map<string, string[]>
 }
 
-/** Joins the parsed pages into a validated catalogue. Throws on a subcategory with no log. */
+/**
+ * Joins the parsed pages into a validated catalogue. Throws on a subcategory with no log, and on a
+ * task in `requirements` when none of its page's titles is a task.
+ */
 export function buildCatalogue(input: CatalogueInput): Catalogue {
   const items = new Map<string, Item>()
   const logs: Log[] = input.logs.map((raw) => ({
@@ -173,9 +185,13 @@ export function buildCatalogue(input: CatalogueInput): Catalogue {
         image: '',
       })),
   ].sort(gameOrder)
+  const idByPage = new Map(input.tasks.filter((t) => t.page).map((t) => [t.page, t.id]))
   const tasks = input.tasks.map((task) => {
     const boss = bossOf.get(task.subcategory)
-    return { ...task, bossId: boss?.id ?? '', logId: boss?.logId ?? '' }
+    const requires = (input.requirements.get(task.id) ?? []).flatMap((page) => idByPage.get(page) ?? [])
+    if (!requires.length && input.requirements.has(task.id))
+      throw new Error(`No listed achievements found on the wiki page of "${task.name}"`)
+    return { ...task, bossId: boss?.id ?? '', logId: boss?.logId ?? '', requires }
   })
 
   return Catalogue.assert({ logs, bosses, items: [...items.values()], tasks })

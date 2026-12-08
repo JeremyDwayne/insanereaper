@@ -21,6 +21,7 @@ const catalogue: Catalogue = {
       tier: 'Master',
       points: 5,
       members: true,
+      requires: [],
     },
   ],
 }

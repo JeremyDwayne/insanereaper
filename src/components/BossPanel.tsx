@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { imageUrl } from '#/catalogue/images.ts'
-import { catalogue, itemsById } from '#/catalogue/index.ts'
+import { catalogue, itemsById, tasksById } from '#/catalogue/index.ts'
 import type { Task } from '#/catalogue/schema.ts'
 import type { Edit } from '#/progress/edit.ts'
 import { chanceByNow, KILL_LABELS, type KillKind, killKinds } from '#/progress/kills.ts'
@@ -257,7 +257,10 @@ type TaskRowProps = {
   edit?: (edit: Edit) => void
 }
 
-/** One achievement. Its editors get a checkbox; visitors see a read-only mark. Open multi-part tasks show their parts. */
+/**
+ * One achievement. Its editors get a checkbox; visitors see a read-only mark. Open multi-part tasks show
+ * their parts, and a task that lists others shows them on request.
+ */
 function TaskRow({ task, done, ticked, edit }: TaskRowProps) {
   const parts = TASK_PARTS[task.id]
   const text = (
@@ -295,6 +298,7 @@ function TaskRow({ task, done, ticked, edit }: TaskRowProps) {
           {points}
         </div>
       )}
+      {task.requires.length > 0 && <Listed ids={task.requires} />}
       {parts && !done && (
         <Parts
           parts={parts}
@@ -306,6 +310,41 @@ function TaskRow({ task, done, ticked, edit }: TaskRowProps) {
             })
           }
         />
+      )}
+    </div>
+  )
+}
+
+/** The achievements a task lists, closed until asked for. Read-only: one kill has to complete them all. */
+function Listed({ ids }: { ids: string[] }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <div className="flex flex-col gap-2 pr-2.5 pb-2.5 pl-10">
+      <span className="flex items-center gap-3.5 text-muted text-xs">
+        {ids.length} listed achievements
+        <button
+          type="button"
+          aria-expanded={open}
+          className="min-h-6 cursor-pointer border-0 bg-transparent p-0 font-semibold text-[13px] text-gold-text"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? 'Hide' : 'Show'}
+        </button>
+      </span>
+      {open && (
+        <ul className="m-0 flex list-none flex-col gap-2 p-0">
+          {ids.map((id) => {
+            const listed = tasksById.get(id)
+            return (
+              listed && (
+                <li key={id} className="text-[13px]">
+                  <strong>{listed.name}</strong> <span className="text-muted text-xs">{listed.tier}</span>
+                  <span className="mt-0.5 block text-muted text-xs">{listed.description}</span>
+                </li>
+              )
+            )
+          })}
+        </ul>
       )}
     </div>
   )
@@ -382,7 +421,7 @@ type TaskTileProps = {
   label?: string
 }
 
-/** An achievement as a tile (see tileClass). Hover shows the description. */
+/** An achievement as a tile (see tileClass). Hover shows the description. A task that lists others shows how many. */
 export function TaskTile({ task, done, edit, label }: TaskTileProps) {
   const box = tileClass(done)
   const text = (
@@ -390,6 +429,7 @@ export function TaskTile({ task, done, edit, label }: TaskTileProps) {
       <strong className="block text-[13px] leading-tight">{task.name}</strong>
       <span className="flex gap-2 text-muted text-xs">
         {label ?? `${task.points} pts`}
+        {task.requires.length > 0 && <span className="whitespace-nowrap">{task.requires.length} listed</span>}
         <TaskWiki task={task} />
       </span>
     </span>
