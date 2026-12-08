@@ -7,7 +7,15 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { promisify } from 'node:util'
 import { type } from 'arktype'
-import { buildCatalogue, cleanAliases, parseLogs, parsePets, parseTasks } from '../src/catalogue/parse.ts'
+import {
+  buildCatalogue,
+  cleanAliases,
+  LISTS_ACHIEVEMENTS,
+  parseLogs,
+  parsePets,
+  parseRequirements,
+  parseTasks,
+} from '../src/catalogue/parse.ts'
 import { type Catalogue, TIERS } from '../src/catalogue/schema.ts'
 import { BOSS_PAGES, GROUP_PREFIXES, LOG_PAGES, SUBCATEGORY_LOGS } from '../src/catalogue/subcategories.ts'
 
@@ -96,6 +104,15 @@ const logs = parseLogs(logsHtml)
 const pets = parsePets(petsHtml)
 const tasks = parseTasks(tasksHtml)
 
+// Tasks that list other tasks name them on their own wiki page.
+const listing = tasks.filter((t) => t.page && LISTS_ACHIEVEMENTS.test(t.description))
+const requirements = new Map<string, string[]>()
+for (let i = 0; i < listing.length; i += 8) {
+  await Promise.all(
+    listing.slice(i, i + 8).map(async (t) => requirements.set(t.id, parseRequirements(await pageHtml(t.page)))),
+  )
+}
+
 // Subcategories that split a shared log get their own boss page and image.
 const splitPages = [...new Set(tasks.map((t) => t.subcategory))]
   .filter((sub) => SUBCATEGORY_LOGS[sub] && !GROUP_PREFIXES.some((p) => sub.startsWith(p)))
@@ -139,7 +156,7 @@ for (const name of itemNames) {
   )
 }
 
-const catalogue = buildCatalogue({ logs, pets, tasks, pageImages, aliases })
+const catalogue = buildCatalogue({ logs, pets, tasks, pageImages, aliases, requirements })
 
 const noImage = [...catalogue.logs, ...catalogue.bosses].filter((x) => !x.wikiImage).map((x) => x.name)
 if (noImage.length) throw new Error(`No boss image, add a page to LOG_PAGES or BOSS_PAGES: ${noImage.join(', ')}`)
@@ -219,4 +236,6 @@ console.log(
   `${catalogue.logs.length} logs, ${catalogue.bosses.length} bosses, ${rows} rows, ${catalogue.items.length} unique items`,
 )
 console.log(`${catalogue.tasks.length} tasks, ${points} points: ${perTier}`)
+const lists = catalogue.tasks.filter((t) => t.requires.length)
+console.log(`${lists.length} tasks list ${lists.reduce((sum, t) => sum + t.requires.length, 0)} achievements`)
 if (noPet.length) console.log(`Logs with no pet found: ${noPet.join(', ')}`)

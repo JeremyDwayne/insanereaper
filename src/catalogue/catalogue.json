@@ -148,7 +148,8 @@
     "Raxii",
     "Arraxi pet chance",
     "Atraxxi",
-    "Araxxite"
+    "Araxxite",
+    "Arxi"
    ],
    "entries": [
     {
@@ -360,7 +361,9 @@
     "Archon glacor",
     "Acrh glacor",
     "Arc glac",
-    "Arch glacie"
+    "Arch glacie",
+    "Arch gglacor",
+    "Archg glacor"
    ],
    "entries": [
     {
@@ -472,7 +475,8 @@
     "Barrows bro",
     "Original barrows",
     "Getting to barrows brothers",
-    "The borrows brothers"
+    "The borrows brothers",
+    "Barrow bros"
    ],
    "entries": [
     {
@@ -1037,7 +1041,8 @@
     "Gwd1 sara",
     "Commander zilyanan",
     "Commander zylana",
-    "C zilyana"
+    "C zilyana",
+    "Zyljana"
    ],
    "entries": [
     {
@@ -1339,7 +1344,8 @@
     "Coroesus",
     "Croesus nodes",
     "Croesues",
-    "Croeasus"
+    "Croeasus",
+    "Croseuss"
    ],
    "entries": [
     {
@@ -1492,7 +1498,8 @@
     "Daggantoh kings",
     "Daganoth kins",
     "Dagonith king",
-    "Dagoth kings"
+    "Dagoth kings",
+    "Daggoth kings"
    ],
    "entries": [
     {
@@ -1681,7 +1688,8 @@
     "Flech hatcher",
     "Mhekamahz",
     "Eye boss",
-    "Fleshatcher"
+    "Fleshatcher",
+    "Mehkarnaz"
    ],
    "entries": [
     {
@@ -1693,7 +1701,7 @@
      "rarity": "1/128"
     },
     {
-     "itemId": "mhekarnahzs-eye",
+     "itemId": "flesh-hatchling-mhekarnahz",
      "rarity": "10/800"
     }
    ]
@@ -1782,7 +1790,9 @@
     "Cleanse the gate of elidinis",
     "Gate of elidnus",
     "Tor der Elidinis",
-    "Gates of Eli"
+    "Gates of Eli",
+    "Gate of elisions",
+    "Gate of elididnis"
    ],
    "entries": [
     {
@@ -1941,7 +1951,8 @@
     "General grardoor",
     "General garaador",
     "Grarador",
-    "Gen gar"
+    "Gen gar",
+    "General garage door"
    ],
    "entries": [
     {
@@ -2066,7 +2077,11 @@
     "Blood nite",
     "Blud nite",
     "Ghrazi bloodknight",
-    "Grazhi knights"
+    "Grazhi knights",
+    "Gbn",
+    "Grahzi knights",
+    "Grazhi blood knights",
+    "Grazi bloodknights"
    ],
    "entries": [
     {
@@ -2181,7 +2196,8 @@
     "Fiant mole",
     "Gian tmole",
     "Giant mple",
-    "Micro Mole"
+    "Micro Mole",
+    "Giant miole"
    ],
    "entries": [
     {
@@ -2262,7 +2278,8 @@
     "Grgorovic",
     "Grigorovic",
     "Gwd2 sliske",
-    "Grevoric"
+    "Grevoric",
+    "Gregavoric"
    ],
    "entries": [
     {
@@ -2562,7 +2579,9 @@
     "Ivar. king of bones",
     "Ivar king of the bones",
     "Ivar the bone king",
-    "Ivan boss"
+    "Ivan boss",
+    "Ivaar",
+    "Ivae"
    ],
    "entries": [
     {
@@ -2658,7 +2677,8 @@
     "Kalpphite king",
     "K king",
     "Kaplphite king",
-    "Kaphlite king"
+    "Kaphlite king",
+    "Alphite king"
    ],
    "entries": [
     {
@@ -2794,7 +2814,8 @@
     "Kalphtie queen",
     "Kaplphite queen",
     "Kalpohite queen",
-    "Kalhphite queen"
+    "Kalhphite queen",
+    "Khalfite queen"
    ],
    "entries": [
     {
@@ -2975,7 +2996,9 @@
     "Ing black dragon",
     "King black draagon",
     "King blackd ragon",
-    "Kbd rs3"
+    "Kbd rs3",
+    "King of black dragon",
+    "Knig black dragon"
    ],
    "entries": [
     {
@@ -3313,7 +3336,9 @@
     "K'ril hm",
     "Krilk",
     "Kril tsutsarot",
-    "Kril tsutoroth"
+    "Kril tsutoroth",
+    "Kril tasks",
+    "Krril"
    ],
    "entries": [
     {
@@ -3667,7 +3692,8 @@
     "Magiter",
     "Magoster",
     "Magister'",
-    "Maister"
+    "Maister",
+    "Magisteer"
    ],
    "entries": [
     {
@@ -4178,7 +4204,8 @@
     "Raksha der Schattenkoloss",
     "How to get to raksha",
     "Rakcha",
-    "Raksha shadow"
+    "Raksha shadow",
+    "Rakscha"
    ],
    "entries": [
     {
@@ -4610,7 +4637,8 @@
     "Of rebirth",
     "Sanctum of rebirth dungeon",
     "Sanktum of rebirth",
-    "Hm sanctum"
+    "Hm sanctum",
+    "Temple of rebirth"
    ],
    "entries": [
     {
@@ -4694,7 +4722,8 @@
     "Sliverquil",
     "Silverquilll",
     "Silverq",
-    "Dreadquil"
+    "Dreadquil",
+    "Sivlerquill"
    ],
    "entries": [
     {
@@ -5076,7 +5105,8 @@
     "Amnishi temple",
     "Temple of amini",
     "Ed1'",
-    "Elite dungeon1"
+    "Elite dungeon1",
+    "Temple of aminishi teleport"
    ],
    "entries": [
     {
@@ -5329,8 +5359,8 @@
    "name": "TzTok-Jad and Har-Aken",
    "title": "Kal-Haar-Xil",
    "page": "Fight Kiln",
-   "wikiImage": "/images/thumb/TzTok-Jad.png/392px-TzTok-Jad.png?dd4ac",
-   "image": "68d7bf05396d45be5e5a.png",
+   "wikiImage": "/images/thumb/TzTok-Jad.png/392px-TzTok-Jad.png?cf05c",
+   "image": "864198a6503639fb282a.png",
    "aliases": [
     "The 702",
     "Tztokjad",
@@ -5699,8 +5729,8 @@
    "name": "Zemouregal & Vorkath",
    "title": "The Walled Guardian",
    "page": "Zemouregal & Vorkath",
-   "wikiImage": "/images/thumb/Vorkath.png/392px-Vorkath.png?547c0",
-   "image": "326096dc338167f08eb5.png",
+   "wikiImage": "/images/thumb/Zemouregal_%28skeletal%29.png/392px-Zemouregal_%28skeletal%29.png?d404b",
+   "image": "db62fd1b86555d88f235.png",
    "aliases": [
     "Zemouregal and vorkath",
     "Z&v",
@@ -6180,8 +6210,8 @@
    "name": "TzTok-Jad",
    "logId": "tztok-jad-and-har-aken",
    "page": "TzTok-Jad",
-   "wikiImage": "/images/thumb/TzTok-Jad.png/392px-TzTok-Jad.png?dd4ac",
-   "image": "68d7bf05396d45be5e5a.png"
+   "wikiImage": "/images/thumb/TzTok-Jad.png/392px-TzTok-Jad.png?cf05c",
+   "image": "864198a6503639fb282a.png"
   },
   {
    "id": "verak-lith",
@@ -6236,8 +6266,8 @@
    "name": "Zemouregal & Vorkath",
    "logId": "zemouregal-vorkath",
    "page": "Zemouregal & Vorkath",
-   "wikiImage": "/images/thumb/Vorkath.png/392px-Vorkath.png?547c0",
-   "image": "326096dc338167f08eb5.png"
+   "wikiImage": "/images/thumb/Zemouregal_%28skeletal%29.png/392px-Zemouregal_%28skeletal%29.png?d404b",
+   "image": "db62fd1b86555d88f235.png"
   },
   {
    "id": "boss-dungeon-sanctum-of-rebirth",
@@ -6274,7 +6304,8 @@
     "Devourer's armguard",
     "Schützer der Vertilgerin",
     "Devourer gaurd",
-    "Devouers guard"
+    "Devouers guard",
+    "Devour's guard"
    ]
   },
   {
@@ -6322,7 +6353,9 @@
     "Tumaken's light",
     "T light",
     "Tumekins",
-    "Tukemens light"
+    "Tukemens light",
+    "Temekens light",
+    "Tumekens' light"
    ]
   },
   {
@@ -6416,7 +6449,8 @@
     "Devorers nexus",
     "Devourors nexus",
     "Devoures nexus",
-    "Devourer's nexus unattuned"
+    "Devourer's nexus unattuned",
+    "Dev nexus"
    ]
   },
   {
@@ -6536,7 +6570,8 @@
     "Leg bottom",
     "Bottom leg",
     "Spiderleg bottom",
-    "Bottom spider leg"
+    "Bottom spider leg",
+    "Bottom leg piece"
    ]
   },
   {
@@ -7085,7 +7120,8 @@
     "Corupted sigil",
     "Curroption sigil",
     "Curruption sigil",
-    "Barrow sigil"
+    "Barrow sigil",
+    "Corrruption sigil"
    ]
   },
   {
@@ -10319,7 +10355,8 @@
     "Croesus foultouch",
     "Croesus fyrtorch",
     "Faulige Croesus-Fackel",
-    "Croesus-Fackel"
+    "Croesus-Fackel",
+    "Croesus foul"
    ]
   },
   {
@@ -10857,14 +10894,16 @@
    ]
   },
   {
-   "id": "mhekarnahzs-eye",
-   "name": "Mhekarnahz's eye",
+   "id": "flesh-hatchling-mhekarnahz",
+   "name": "Flesh-hatchling Mhekarnahz",
    "pet": true,
-   "wikiImage": "/images/Mhekarnahz%27s_eye.png?0f8d9",
-   "image": "e593871698029631e46b.png",
+   "wikiImage": "/images/Flesh-hatchling_Mhekarnahz.png?ca257",
+   "image": "00465525c5ea55e2838d.png",
    "aliases": [
-    "Mhekarnahz eye",
-    "Mhekarnahz-Auge"
+    "Mhekarnahz die Fleischbrut",
+    "Fleischbrut",
+    "Flesh-hatchling",
+    "Flesh hatchling"
    ]
   },
   {
@@ -10984,7 +11023,9 @@
     "Scrpture of elidinis",
     "Elid book",
     "Book of elidnis",
-    "Scripture of elidinas"
+    "Scripture of elidinas",
+    "Scripture elidinis",
+    "Book of eldinis"
    ]
   },
   {
@@ -11372,7 +11413,8 @@
     "Malachi tooth",
     "Malachis tooth",
     "Crimson Covenant",
-    "Malachis crossbows"
+    "Malachis crossbows",
+    "Malchi's tooth"
    ]
   },
   {
@@ -11602,7 +11644,8 @@
     "Crst of seren",
     "Serenic crest",
     "Serens crest",
-    "Crest of seren'"
+    "Crest of seren'",
+    "Crest of sern"
    ]
   },
   {
@@ -12148,7 +12191,8 @@
     "Stabilization gem",
     "Fractures stabilisation gem",
     "Fsoa gem",
-    "Zerbrochenes Stabilisierungsjuwel"
+    "Zerbrochenes Stabilisierungsjuwel",
+    "Fractured stab"
    ]
   },
   {
@@ -12380,7 +12424,8 @@
     "Draconic visag",
     "Draconic viage",
     "Dragconic visage",
-    "Draconic visgae"
+    "Draconic visgae",
+    "Draconinc visage"
    ]
   },
   {
@@ -13576,7 +13621,8 @@
     "Gloves of passsage",
     "Gloves of havoc",
     "Ring of passing",
-    "Passage glove"
+    "Passage glove",
+    "Glove of the passage"
    ]
   },
   {
@@ -14015,7 +14061,8 @@
     "Virtue book",
     "Virus book",
     "Book of virtus",
-    "Virtus bok"
+    "Virtus bok",
+    "Virtus book broken"
    ]
   },
   {
@@ -14232,7 +14279,8 @@
     "Praisul codex",
     "Ruination codex",
     "Prasul order codex",
-    "Curse codex"
+    "Curse codex",
+    "Affliction codex"
    ]
   },
   {
@@ -14862,7 +14910,8 @@
     "Seer heart",
     "Heart of the ser",
     "Heart of sear",
-    "Heart of the seet"
+    "Heart of the seet",
+    "Heart of the seeer"
    ]
   },
   {
@@ -15001,7 +15050,8 @@
     "Oculist ring",
     "Osseus ring",
     "Okkultisten-Ring",
-    "Occutist ring"
+    "Occutist ring",
+    "Necrosis ring"
    ]
   },
   {
@@ -15976,7 +16026,8 @@
     "Scripure of ful",
     "Scriputre of ful",
     "Ful scrip",
-    "Schrift von Ful"
+    "Schrift von Ful",
+    "Scriture of ful"
    ]
   },
   {
@@ -16301,7 +16352,8 @@
     "Drago rider lance",
     "Dragon rier lance",
     "Dragon rider lacne",
-    "Dragon rider la"
+    "Dragon rider la",
+    "Vindicta lance"
    ]
   },
   {
@@ -16551,7 +16603,8 @@
     "Bow top",
     "Top of the last",
     "Top of the last guardian bow",
-    "Obere Hälfte des Bogens des letzten Wächters"
+    "Obere Hälfte des Bogens des letzten Wächters",
+    "Bolg top"
    ]
   },
   {
@@ -16805,7 +16858,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "1248",
@@ -16817,7 +16871,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "1249",
@@ -16829,7 +16884,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "1250",
@@ -16841,7 +16897,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "1251",
@@ -16853,7 +16910,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "1255",
@@ -16865,7 +16923,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "barrows",
-   "logId": "barrows"
+   "logId": "barrows",
+   "requires": []
   },
   {
    "id": "1263",
@@ -16877,7 +16936,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "chaos-elemental",
-   "logId": "chaos-elemental"
+   "logId": "chaos-elemental",
+   "requires": []
   },
   {
    "id": "1267",
@@ -16889,7 +16949,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "chaos-elemental",
-   "logId": "chaos-elemental"
+   "logId": "chaos-elemental",
+   "requires": []
   },
   {
    "id": "1271",
@@ -16901,7 +16962,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "corporeal-beast",
-   "logId": "corporeal-beast"
+   "logId": "corporeal-beast",
+   "requires": []
   },
   {
    "id": "1275",
@@ -16913,7 +16975,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "corporeal-beast",
-   "logId": "corporeal-beast"
+   "logId": "corporeal-beast",
+   "requires": []
   },
   {
    "id": "1276",
@@ -16925,7 +16988,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "corporeal-beast",
-   "logId": "corporeal-beast"
+   "logId": "corporeal-beast",
+   "requires": []
   },
   {
    "id": "1280",
@@ -16937,7 +17001,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "dagannoth-kings",
-   "logId": "dagannoth-kings"
+   "logId": "dagannoth-kings",
+   "requires": []
   },
   {
    "id": "1286",
@@ -16949,7 +17014,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "dagannoth-kings",
-   "logId": "dagannoth-kings"
+   "logId": "dagannoth-kings",
+   "requires": []
   },
   {
    "id": "1290",
@@ -16961,7 +17027,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "1295",
@@ -16973,7 +17040,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "1302",
@@ -16985,7 +17053,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "har-aken",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "1309",
@@ -16997,7 +17066,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "tztok-jad",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "1318",
@@ -17009,7 +17079,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "1322",
@@ -17021,7 +17092,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "1323",
@@ -17033,7 +17105,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "1327",
@@ -17045,7 +17118,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "kalphite-queen",
-   "logId": "kalphite-queen"
+   "logId": "kalphite-queen",
+   "requires": []
   },
   {
    "id": "1331",
@@ -17057,7 +17131,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "kalphite-queen",
-   "logId": "kalphite-queen"
+   "logId": "kalphite-queen",
+   "requires": []
   },
   {
    "id": "1334",
@@ -17069,7 +17144,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "king-black-dragon",
-   "logId": "king-black-dragon"
+   "logId": "king-black-dragon",
+   "requires": []
   },
   {
    "id": "1343",
@@ -17081,7 +17157,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "legiones",
-   "logId": "legiones"
+   "logId": "legiones",
+   "requires": []
   },
   {
    "id": "1348",
@@ -17093,7 +17170,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "legiones",
-   "logId": "legiones"
+   "logId": "legiones",
+   "requires": []
   },
   {
    "id": "1349",
@@ -17105,7 +17183,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "legiones",
-   "logId": "legiones"
+   "logId": "legiones",
+   "requires": []
   },
   {
    "id": "1353",
@@ -17117,7 +17196,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "1360",
@@ -17129,7 +17209,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "1365",
@@ -17141,7 +17222,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "1366",
@@ -17153,7 +17235,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "1370",
@@ -17165,7 +17248,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "1374",
@@ -17177,7 +17261,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "1377",
@@ -17189,7 +17274,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "1382",
@@ -17201,7 +17287,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "1383",
@@ -17213,7 +17300,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "1384",
@@ -17225,7 +17313,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "1388",
@@ -17237,7 +17326,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "1392",
@@ -17249,7 +17339,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "1397",
@@ -17261,7 +17352,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "1404",
@@ -17273,43 +17365,47 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "1408",
    "name": "Coursing Through You",
    "page": "Coursing Through You",
-   "description": "Defeat Telos, the Warden at 100% or higher enrage after taking the full damage of the virus in phase 5.",
+   "description": "Defeat Telos, the Warden, at 100% or higher enrage after taking the full damage of the virus in phase 5.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Elite",
    "points": 4,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "1409",
    "name": "Stuffed with Anima",
    "page": "Stuffed with Anima",
-   "description": "Defeat Telos, the Warden at 100% or higher enrage after letting him reach a full anima bar in all 5 phases.",
+   "description": "Defeat Telos, the Warden, at 100% or higher enrage after letting him reach a full anima bar in all 5 phases.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Elite",
    "points": 4,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "1413",
    "name": "Telos If You're Angry IV",
    "page": "Telos If You're Angry IV",
-   "description": "Defeat Telos at 500% enrage. (X/500)",
+   "description": "Defeat Telos, the Warden, at 500% enrage. (X/500)",
    "members": true,
    "subcategory": "Telos",
    "tier": "Elite",
    "points": 4,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "1416",
@@ -17321,19 +17417,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "1417",
    "name": "The True Warden",
    "page": "The True Warden",
-   "description": "Defeat Telos, the Warden at 4,000% enrage.",
+   "description": "Defeat Telos, the Warden, at 4,000% enrage.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "1420",
@@ -17345,7 +17443,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "1426",
@@ -17357,7 +17456,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "1431",
@@ -17369,7 +17469,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "1432",
@@ -17381,7 +17482,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "1450",
@@ -17393,7 +17495,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1461",
@@ -17405,7 +17508,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1462",
@@ -17417,7 +17521,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1463",
@@ -17429,7 +17534,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1466",
@@ -17441,7 +17547,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "masuta",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1478",
@@ -17453,7 +17560,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "masuta",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1479",
@@ -17465,7 +17573,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "masuta",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1480",
@@ -17477,7 +17586,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "masuta",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1483",
@@ -17489,7 +17599,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1494",
@@ -17501,7 +17612,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1495",
@@ -17513,7 +17625,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "1509",
@@ -17525,7 +17638,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1520",
@@ -17537,7 +17651,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1521",
@@ -17549,7 +17664,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1524",
@@ -17561,7 +17677,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1535",
@@ -17573,7 +17690,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1536",
@@ -17585,7 +17703,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1539",
@@ -17597,7 +17716,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1550",
@@ -17609,7 +17729,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1552",
@@ -17621,7 +17742,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "1568",
@@ -17633,7 +17755,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1579",
@@ -17645,7 +17768,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1581",
@@ -17657,7 +17781,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1582",
@@ -17669,7 +17794,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1585",
@@ -17681,7 +17807,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1596",
@@ -17693,7 +17820,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1597",
@@ -17705,7 +17833,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1598",
@@ -17717,7 +17846,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1599",
@@ -17729,7 +17859,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1602",
@@ -17741,7 +17872,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1613",
@@ -17753,7 +17885,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1614",
@@ -17765,7 +17898,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1615",
@@ -17777,7 +17911,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1616",
@@ -17789,7 +17924,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "1622",
@@ -17801,7 +17937,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "1628",
@@ -17813,7 +17950,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "1637",
@@ -17825,7 +17963,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "1643",
@@ -17837,7 +17976,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "1647",
@@ -17849,7 +17989,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "1648",
@@ -17861,7 +18002,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "1652",
@@ -17873,7 +18015,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "1658",
@@ -17885,7 +18028,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "1663",
@@ -17897,7 +18041,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "1667",
@@ -17909,7 +18054,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "1673",
@@ -17921,7 +18067,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "1677",
@@ -17933,7 +18080,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "1686",
@@ -17945,7 +18093,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "1693",
@@ -17957,7 +18106,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "1697",
@@ -17969,7 +18119,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "1700",
@@ -17981,7 +18132,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "1707",
@@ -17993,7 +18145,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "1712",
@@ -18005,7 +18158,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "1715",
@@ -18017,7 +18171,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "1722",
@@ -18029,7 +18184,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "1727",
@@ -18041,7 +18197,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "1730",
@@ -18053,7 +18210,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "1737",
@@ -18065,7 +18223,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "1741",
@@ -18077,7 +18236,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "1756",
@@ -18089,7 +18249,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1761",
@@ -18101,7 +18262,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1762",
@@ -18113,7 +18275,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1763",
@@ -18125,7 +18288,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1764",
@@ -18137,7 +18301,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1765",
@@ -18149,7 +18314,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1768",
@@ -18161,7 +18327,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1773",
@@ -18173,7 +18340,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1774",
@@ -18185,7 +18353,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1775",
@@ -18197,19 +18366,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1776",
    "name": "Make Friends and Influence People",
    "page": "Make Friends and Influence People",
-   "description": "Use asphyxiate on Yakamaru's north pool and have the whole raid survive.",
+   "description": "Defeat Yakamaru after using the 'Asphyxiate' ability on the north pool and ensuring your group survives.",
    "members": true,
    "subcategory": "Yakamaru",
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "1777",
@@ -18221,7 +18392,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "2947",
@@ -18233,7 +18405,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "2951",
@@ -18245,7 +18418,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "2952",
@@ -18257,7 +18431,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "2953",
@@ -18269,7 +18444,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "2974",
@@ -18281,7 +18457,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "2979",
@@ -18293,7 +18470,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "2988",
@@ -18305,7 +18483,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "2994",
@@ -18317,55 +18496,60 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "2998",
    "name": "Can't Touch This",
    "page": "Can't Touch This",
-   "description": "Defeat Kerapac, the bound without getting hit by his 'Lightning Strike' attack.",
+   "description": "Defeat Kerapac, the bound, without getting hit by his 'Lightning Strike' attack.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Hard",
    "points": 3,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "2999",
    "name": "Definitely Can't Touch This",
    "page": "Definitely Can't Touch This",
-   "description": "Defeat Kerapac, the bound in hard mode without being hit by his 'Lightning Strike' attack.",
+   "description": "Defeat Kerapac, the bound, in hard mode without being hit by his 'Lightning Strike' attack.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3000",
    "name": "The Ultimate Tank Test",
    "page": "The Ultimate Tank Test",
-   "description": "Defeat Kerapac, the bound in hard mode without entering an echo's time thread.",
+   "description": "Defeat Kerapac, the bound, in hard mode without entering an echo's time thread.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3001",
    "name": "If I Could Turn Back Time... I Wouldn't",
    "page": "If I Could Turn Back Time... I Wouldn't",
-   "description": "Defeat Kerapac, the bound without using the 'Warp Time' action ability.",
+   "description": "Defeat Kerapac, the bound, without using the 'Warp Time' action ability.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Hard",
    "points": 3,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3029",
@@ -18377,7 +18561,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3036",
@@ -18389,7 +18574,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3043",
@@ -18401,7 +18587,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3046",
@@ -18413,7 +18600,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3047",
@@ -18425,19 +18613,21 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3049",
    "name": "If I Could Turn Back Time... I Definitely Wouldn't",
    "page": "If I Could Turn Back Time... I Definitely Wouldn't",
-   "description": "Defeat Kerapac, the bound in hard mode without using the 'Warp Time' action ability.",
+   "description": "Defeat Kerapac, the bound, in hard mode without using the 'Warp Time' action ability.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3065",
@@ -18449,7 +18639,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3071",
@@ -18461,7 +18652,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3076",
@@ -18473,7 +18665,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3077",
@@ -18485,7 +18678,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3127",
@@ -18497,7 +18691,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3131",
@@ -18509,19 +18704,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3138",
    "name": "Are You Winning, Zam? IV",
    "page": "Are You Winning, Zam? IV",
-   "description": "Defeat Zamorak at 500% enrage in a solo encounter.",
+   "description": "Defeat Zamorak, Lord of Chaos, solo at 500% enrage.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Elite",
    "points": 4,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3140",
@@ -18533,7 +18730,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3141",
@@ -18545,19 +18743,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3142",
    "name": "Lord of Chaos (Gold)",
    "page": "Lord of Chaos (Gold)",
-   "description": "Defeating Zamorak, Lord of Chaos in a group at 4,000% enrage.",
+   "description": "Defeat Zamorak, Lord of Chaos, in a group at 4,000% enrage.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3144",
@@ -18569,19 +18769,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3145",
    "name": "Wrath of Chaos",
    "page": "Wrath of Chaos (achievement)",
-   "description": "Defeat Zamorak, Lord of Chaos solo at 4,000% enrage.",
+   "description": "Defeat Zamorak, Lord of Chaos, solo at 4,000% enrage.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3301",
@@ -18593,7 +18795,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "hermod-the-spirit-of-war",
-   "logId": "hermod-the-spirit-of-war"
+   "logId": "hermod-the-spirit-of-war",
+   "requires": []
   },
   {
    "id": "3309",
@@ -18605,7 +18808,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3414",
@@ -18617,7 +18821,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3421",
@@ -18629,7 +18834,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3474",
@@ -18641,7 +18847,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3480",
@@ -18653,7 +18860,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3487",
@@ -18665,7 +18873,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3493",
@@ -18677,7 +18886,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3500",
@@ -18689,7 +18899,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3506",
@@ -18701,19 +18912,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3511",
    "name": "They'll Just Come Back Anyways",
    "page": "They'll Just Come Back Anyways",
-   "description": "Defeat Vermyx, Brood Mother, while four of her coilspawn are still alive.",
+   "description": "Defeat Vermyx, Brood Mother, with 4 active coilspawns.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3631",
@@ -18725,7 +18938,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3632",
@@ -18737,7 +18951,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3633",
@@ -18749,7 +18964,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3634",
@@ -18761,7 +18977,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3635",
@@ -18773,7 +18990,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3636",
@@ -18785,7 +19003,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3637",
@@ -18797,7 +19016,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3638",
@@ -18809,7 +19029,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3639",
@@ -18821,7 +19042,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "araxxi",
-   "logId": "araxxi"
+   "logId": "araxxi",
+   "requires": []
   },
   {
    "id": "3640",
@@ -18833,7 +19055,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "barrows",
-   "logId": "barrows"
+   "logId": "barrows",
+   "requires": []
   },
   {
    "id": "3641",
@@ -18845,7 +19068,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "barrows",
-   "logId": "barrows"
+   "logId": "barrows",
+   "requires": []
   },
   {
    "id": "3642",
@@ -18857,7 +19081,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "chaos-elemental",
-   "logId": "chaos-elemental"
+   "logId": "chaos-elemental",
+   "requires": []
   },
   {
    "id": "3643",
@@ -18869,7 +19094,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "corporeal-beast",
-   "logId": "corporeal-beast"
+   "logId": "corporeal-beast",
+   "requires": []
   },
   {
    "id": "3644",
@@ -18881,7 +19107,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "corporeal-beast",
-   "logId": "corporeal-beast"
+   "logId": "corporeal-beast",
+   "requires": []
   },
   {
    "id": "3645",
@@ -18893,7 +19120,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "corporeal-beast",
-   "logId": "corporeal-beast"
+   "logId": "corporeal-beast",
+   "requires": []
   },
   {
    "id": "3646",
@@ -18905,7 +19133,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3647",
@@ -18917,7 +19146,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3648",
@@ -18929,19 +19159,21 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3649",
    "name": "The One That Speaks But Doesn't Stun",
    "page": "The One That Speaks But Doesn't Stun",
-   "description": "Defeat Raksha, the Shadow Colossus without being stunned by his 'Tail Sweep', 'Trampling Charge' and 'Shadow bomb' attacks.",
+   "description": "Defeat Raksha, the Shadow Colossus, without being stunned by his 'Tail Sweep', 'Trampling Charge' and 'Shadow bomb' attacks.",
    "members": true,
    "subcategory": "Raksha",
    "tier": "Elite",
    "points": 4,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3650",
@@ -18953,55 +19185,60 @@
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3651",
    "name": "Let the Poison In",
    "page": "Let the Poison In",
-   "description": "Defeat Raksha, the Shadow Colossus without expelling any poisonous shadow energy from his 'Mind Flay' attack.",
+   "description": "Defeat Raksha, the Shadow Colossus, without expelling any poisonous shadow energy from his 'Mind Flay' attack.",
    "members": true,
    "subcategory": "Raksha",
    "tier": "Elite",
    "points": 4,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3652",
    "name": "Flow State",
    "page": "Flow State (achievement)",
-   "description": "Defeat Raksha, the Shadow Colossus after using the correct protection prayer against all of his basic attacks.",
+   "description": "Defeat Raksha, the Shadow Colossus, after using the correct protection prayer against all of his basic attacks.",
    "members": true,
    "subcategory": "Raksha",
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3653",
    "name": "Cleaning Up the Shadows",
    "page": "Cleaning Up the Shadows",
-   "description": "Defeat Raksha, the Shadow Colossus after entering phase 4 with no active shadow pools.",
+   "description": "Defeat Raksha, the Shadow Colossus, after entering phase 4 with no active shadow pools.",
    "members": true,
    "subcategory": "Raksha",
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3654",
    "name": "No Bombs Allowed",
    "page": "No Bombs Allowed",
-   "description": "Defeat Raksha, the Shadow Colossus without letting him use his 'Shadow Bomb' attack in phase 4.",
+   "description": "Defeat Raksha, the Shadow Colossus, without letting him use his 'Shadow Bomb' attack in phase 4.",
    "members": true,
    "subcategory": "Raksha",
    "tier": "Elite",
    "points": 4,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3655",
@@ -19013,7 +19250,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": []
   },
   {
    "id": "3656",
@@ -19025,7 +19263,14 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": [
+    "2951",
+    "3652",
+    "3649",
+    "3653",
+    "3654"
+   ]
   },
   {
    "id": "3657",
@@ -19037,7 +19282,14 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "raksha",
-   "logId": "raksha"
+   "logId": "raksha",
+   "requires": [
+    "2952",
+    "3649",
+    "3650",
+    "3651",
+    "3655"
+   ]
   },
   {
    "id": "3658",
@@ -19049,7 +19301,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3659",
@@ -19061,7 +19314,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3660",
@@ -19073,7 +19327,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3661",
@@ -19085,7 +19340,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3662",
@@ -19097,7 +19353,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3663",
@@ -19109,7 +19366,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3664",
@@ -19121,7 +19379,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3665",
@@ -19133,7 +19392,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3666",
@@ -19145,7 +19405,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "tzkal-zuk",
-   "logId": "tzkal-zuk"
+   "logId": "tzkal-zuk",
+   "requires": []
   },
   {
    "id": "3667",
@@ -19157,7 +19418,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3668",
@@ -19169,7 +19431,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3669",
@@ -19181,7 +19444,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3670",
@@ -19193,7 +19457,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3671",
@@ -19205,31 +19470,34 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3672",
    "name": "Shatterproof",
    "page": "Shatterproof",
-   "description": "Defeat Kerapac, the bound without letting him send a rift of time from his 'Shatter' attack.",
+   "description": "Defeat Kerapac, the bound, without letting him send a rift of time from his 'Shatter' attack.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Hard",
    "points": 3,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3673",
    "name": "Ready, Set, Go!",
    "page": "Ready, Set, Go!",
-   "description": "Defeat Kerapac, the bound without being hit by his 'Jumping Slam' attack.",
+   "description": "Defeat Kerapac, the bound, without being hit by his 'Jumping Slam' attack.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Hard",
    "points": 3,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3674",
@@ -19241,19 +19509,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3675",
    "name": "One At a Time",
    "page": "One At a Time",
-   "description": "Defeat Kerapac, the bound in hard mode, without letting him jump more than once each phase from his 'Jumping Slam' attack.",
+   "description": "Defeat Kerapac, the bound, in hard mode, without letting him jump more than once each phase from his 'Jumping Slam' attack.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Elite",
    "points": 4,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3676",
@@ -19265,7 +19535,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3677",
@@ -19277,7 +19548,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3678",
@@ -19289,31 +19561,43 @@
    "tier": "Master",
    "points": 5,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": []
   },
   {
    "id": "3679",
    "name": "Kerapac, the bound (perfect)",
    "page": "Kerapac, the bound (perfect)",
-   "description": "Defeat Kerapac, the bound in hard mode, solo while completing the listed achievements.",
+   "description": "Defeat Kerapac, the bound, in hard mode, solo while completing the listed achievements.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": [
+    "3672",
+    "3673",
+    "2999",
+    "3676"
+   ]
   },
   {
    "id": "3680",
    "name": "Kerapac, the bound (unorthodox)",
    "page": "Kerapac, the bound (unorthodox)",
-   "description": "Defeat Kerapac, the bound in hard mode, solo while completing the listed achievements.",
+   "description": "Defeat Kerapac, the bound, in hard mode, solo while completing the listed achievements.",
    "members": true,
    "subcategory": "Kerapac",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "kerapac",
-   "logId": "kerapac"
+   "logId": "kerapac",
+   "requires": [
+    "3677",
+    "3675",
+    "3678"
+   ]
   },
   {
    "id": "3681",
@@ -19325,7 +19609,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3682",
@@ -19337,7 +19622,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3683",
@@ -19349,7 +19635,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3684",
@@ -19361,7 +19648,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3685",
@@ -19373,7 +19661,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3686",
@@ -19385,7 +19674,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3687",
@@ -19397,19 +19687,21 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "arch-glacor",
-   "logId": "arch-glacor"
+   "logId": "arch-glacor",
+   "requires": []
   },
   {
    "id": "3688",
    "name": "Lord of Chaos",
    "page": "Lord of Chaos (achievement)",
-   "description": "Defeat Zamorak, Lord of Chaos in a group at 500% enrage.",
+   "description": "Defeat Zamorak, Lord of Chaos, in a group at 500% enrage.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Elite",
    "points": 4,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3689",
@@ -19421,7 +19713,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3690",
@@ -19433,7 +19726,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3691",
@@ -19445,55 +19739,67 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3692",
    "name": "Can't touch this III",
    "page": "Can't touch this III",
-   "description": "Defeat Zamorak, Lord of Chaos at 750% or higher enrage without letting him use a special attack.",
+   "description": "Defeat Zamorak, Lord of Chaos, at 750% or higher enrage without letting him use a special attack.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3693",
    "name": "Zamehameha",
    "page": "Zamehameha",
-   "description": "Defeat Zamorak, Lord of Chaos at 1,000% or higher enrage after letting him fully charge his world-ending attack in phase 7.",
+   "description": "Defeat Zamorak, Lord of Chaos, at 1,000% or higher enrage after letting him fully charge his world-ending attack in phase 7.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3694",
    "name": "Zamorak, Lord of Chaos (unorthodox)",
    "page": "Zamorak, Lord of Chaos (unorthodox)",
-   "description": "Defeat Zamorak, Lord of Chaos at 750% or higher enrage while completing the listed achievements.",
+   "description": "Defeat Zamorak, Lord of Chaos, at 750% or higher enrage while completing the listed achievements.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": [
+    "3702",
+    "3701",
+    "3700",
+    "3699",
+    "3698",
+    "3697"
+   ]
   },
   {
    "id": "3695",
    "name": "Can't touch this I",
    "page": "Can't touch this I",
-   "description": "Defeat Zamorak, Lord of Chaos at 250% or higher enrage without letting him use a special attack.",
+   "description": "Defeat Zamorak, Lord of Chaos, at 250% or higher enrage without letting him use a special attack.",
    "members": true,
    "subcategory": "Zamorak",
    "tier": "Elite",
    "points": 4,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3696",
@@ -19505,7 +19811,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3697",
@@ -19517,7 +19824,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3698",
@@ -19529,7 +19837,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3699",
@@ -19541,7 +19850,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3700",
@@ -19553,7 +19863,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3701",
@@ -19565,7 +19876,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3702",
@@ -19577,7 +19889,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zamorak-lord-of-chaos",
-   "logId": "zamorak-lord-of-chaos"
+   "logId": "zamorak-lord-of-chaos",
+   "requires": []
   },
   {
    "id": "3703",
@@ -19589,7 +19902,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "3704",
@@ -19601,7 +19915,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "3705",
@@ -19613,7 +19928,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "3706",
@@ -19625,7 +19941,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "3707",
@@ -19637,7 +19954,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "giant-mole",
-   "logId": "giant-mole"
+   "logId": "giant-mole",
+   "requires": []
   },
   {
    "id": "3708",
@@ -19649,7 +19967,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "har-aken",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3709",
@@ -19661,7 +19980,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "har-aken",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3710",
@@ -19673,7 +19993,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "har-aken",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3711",
@@ -19685,7 +20006,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "har-aken",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3712",
@@ -19697,7 +20019,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "hermod-the-spirit-of-war",
-   "logId": "hermod-the-spirit-of-war"
+   "logId": "hermod-the-spirit-of-war",
+   "requires": []
   },
   {
    "id": "3713",
@@ -19709,19 +20032,21 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "hermod-the-spirit-of-war",
-   "logId": "hermod-the-spirit-of-war"
+   "logId": "hermod-the-spirit-of-war",
+   "requires": []
   },
   {
    "id": "3714",
    "name": "My Spirit of War Has No Pathetic Attacks",
    "page": "My Spirit of War Has No Pathetic Attacks",
-   "description": "Defeat Hermod, the Spirit of War without being hit by its 'Obliterate' attack.",
+   "description": "Defeat Hermod, the Spirit of War, without being hit by its 'Obliterate' attack.",
    "members": true,
    "subcategory": "Hermod",
    "tier": "Medium",
    "points": 2,
    "bossId": "hermod-the-spirit-of-war",
-   "logId": "hermod-the-spirit-of-war"
+   "logId": "hermod-the-spirit-of-war",
+   "requires": []
   },
   {
    "id": "3715",
@@ -19733,7 +20058,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "tztok-jad",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3716",
@@ -19745,7 +20071,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "tztok-jad",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3717",
@@ -19757,7 +20084,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "tztok-jad",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3718",
@@ -19769,7 +20097,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "tztok-jad",
-   "logId": "tztok-jad-and-har-aken"
+   "logId": "tztok-jad-and-har-aken",
+   "requires": []
   },
   {
    "id": "3719",
@@ -19781,7 +20110,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3720",
@@ -19793,7 +20123,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3721",
@@ -19805,7 +20136,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3722",
@@ -19817,7 +20149,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3723",
@@ -19829,7 +20162,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3724",
@@ -19841,7 +20175,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3725",
@@ -19853,7 +20188,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kalphite-king",
-   "logId": "kalphite-king"
+   "logId": "kalphite-king",
+   "requires": []
   },
   {
    "id": "3726",
@@ -19865,7 +20201,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "kalphite-queen",
-   "logId": "kalphite-queen"
+   "logId": "kalphite-queen",
+   "requires": []
   },
   {
    "id": "3727",
@@ -19877,7 +20214,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kalphite-queen",
-   "logId": "kalphite-queen"
+   "logId": "kalphite-queen",
+   "requires": []
   },
   {
    "id": "3728",
@@ -19889,7 +20227,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kalphite-queen",
-   "logId": "kalphite-queen"
+   "logId": "kalphite-queen",
+   "requires": []
   },
   {
    "id": "3729",
@@ -19901,7 +20240,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "king-black-dragon",
-   "logId": "king-black-dragon"
+   "logId": "king-black-dragon",
+   "requires": []
   },
   {
    "id": "3730",
@@ -19913,7 +20253,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "king-black-dragon",
-   "logId": "king-black-dragon"
+   "logId": "king-black-dragon",
+   "requires": []
   },
   {
    "id": "3731",
@@ -19925,7 +20266,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "king-black-dragon",
-   "logId": "king-black-dragon"
+   "logId": "king-black-dragon",
+   "requires": []
   },
   {
    "id": "3732",
@@ -19937,7 +20279,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "king-black-dragon",
-   "logId": "king-black-dragon"
+   "logId": "king-black-dragon",
+   "requires": []
   },
   {
    "id": "3733",
@@ -19949,7 +20292,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "legiones",
-   "logId": "legiones"
+   "logId": "legiones",
+   "requires": []
   },
   {
    "id": "3734",
@@ -19961,7 +20305,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "legiones",
-   "logId": "legiones"
+   "logId": "legiones",
+   "requires": []
   },
   {
    "id": "3735",
@@ -19973,7 +20318,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "legiones",
-   "logId": "legiones"
+   "logId": "legiones",
+   "requires": []
   },
   {
    "id": "3736",
@@ -19985,7 +20331,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3737",
@@ -19997,7 +20344,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3738",
@@ -20009,7 +20357,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3739",
@@ -20021,7 +20370,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3740",
@@ -20033,7 +20383,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3741",
@@ -20045,7 +20396,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3742",
@@ -20057,7 +20409,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "the-magister",
-   "logId": "the-magister"
+   "logId": "the-magister",
+   "requires": []
   },
   {
    "id": "3743",
@@ -20069,7 +20422,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3744",
@@ -20081,7 +20435,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3745",
@@ -20093,7 +20448,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3746",
@@ -20105,7 +20461,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3747",
@@ -20117,7 +20474,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3748",
@@ -20129,7 +20487,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3749",
@@ -20141,7 +20500,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3750",
@@ -20153,7 +20513,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex",
-   "logId": "nex"
+   "logId": "nex",
+   "requires": []
   },
   {
    "id": "3751",
@@ -20165,7 +20526,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3752",
@@ -20177,7 +20539,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3753",
@@ -20189,7 +20552,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3754",
@@ -20201,7 +20565,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3755",
@@ -20213,7 +20578,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3756",
@@ -20225,31 +20591,34 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3757",
    "name": "You're Not Strong Enough",
    "page": "You're Not Strong Enough",
-   "description": "Defeat Nex, Angel of Death in a team of 7 or fewer without letting any Praesul mages gather their full strength.",
+   "description": "Defeat Nex, Angel of Death, in a team of 7 or fewer without letting any Praesul mages gather their full strength.",
    "members": true,
    "subcategory": "Nex, Angel of Death",
    "tier": "Elite",
    "points": 4,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3758",
    "name": "One for All",
    "page": "One for All",
-   "description": "Defeat Nex, Angel of Death in a team of 7 or fewer without more than one player getting caught in her 'Elemental Lockdown' attack.",
+   "description": "Defeat Nex, Angel of Death, in a team of 7 or fewer without more than one player getting caught in her 'Elemental Lockdown' attack.",
    "members": true,
    "subcategory": "Nex, Angel of Death",
    "tier": "Elite",
    "points": 4,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3759",
@@ -20261,7 +20630,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3760",
@@ -20273,7 +20643,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3761",
@@ -20285,7 +20656,16 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": [
+    "3754",
+    "3755",
+    "3756",
+    "3757",
+    "3758",
+    "3759",
+    "3760"
+   ]
   },
   {
    "id": "3762",
@@ -20297,7 +20677,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3763",
@@ -20309,7 +20690,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3764",
@@ -20321,19 +20703,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3765",
    "name": "You're still not strong enough",
    "page": "You're still not strong enough",
-   "description": "Defeat Nex, Angel of Death in a team of 7 or fewer after defeating each Praesul at their full strength.",
+   "description": "Defeat Nex, Angel of Death, in a team of 7 or fewer after defeating each Praesul at their full strength.",
    "members": true,
    "subcategory": "Nex, Angel of Death",
    "tier": "Elite",
    "points": 4,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3766",
@@ -20345,7 +20729,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3767",
@@ -20357,7 +20742,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3768",
@@ -20369,7 +20755,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3769",
@@ -20381,7 +20768,16 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": [
+    "3762",
+    "3763",
+    "3764",
+    "3765",
+    "3766",
+    "3767",
+    "3768"
+   ]
   },
   {
    "id": "3770",
@@ -20393,19 +20789,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3771",
    "name": "Nex, Angel of Death (solo)",
    "page": "Nex, Angel of Death (solo)",
-   "description": "Defeat Nex, Angel of Death solo.",
+   "description": "Defeat Nex, Angel of Death, solo.",
    "members": true,
    "subcategory": "Nex, Angel of Death",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "nex-angel-of-death",
-   "logId": "nex-angel-of-death"
+   "logId": "nex-angel-of-death",
+   "requires": []
   },
   {
    "id": "3772",
@@ -20417,7 +20815,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "3773",
@@ -20429,7 +20828,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "3774",
@@ -20441,7 +20841,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "3775",
@@ -20453,7 +20854,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "3776",
@@ -20465,7 +20867,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "3777",
@@ -20477,7 +20880,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "queen-black-dragon",
-   "logId": "queen-black-dragon"
+   "logId": "queen-black-dragon",
+   "requires": []
   },
   {
    "id": "3778",
@@ -20489,7 +20893,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3779",
@@ -20501,7 +20906,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3780",
@@ -20513,55 +20919,60 @@
    "tier": "Master",
    "points": 5,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3781",
    "name": "I Hold Your Oath Fulfilled",
    "page": "I Hold Your Oath Fulfilled",
-   "description": "Defeat Rasial, the First Necromancer without being hit by his 'Ghost Wall' attack.",
+   "description": "Defeat Rasial, the First Necromancer, without being hit by his 'Ghost Wall' attack.",
    "members": true,
    "subcategory": "Rasial",
    "tier": "Hard",
    "points": 3,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3782",
    "name": "Minions Miss Me, Rasial Fears Me",
    "page": "Minions Miss Me, Rasial Fears Me",
-   "description": "Defeat Rasial, the First Necromancer without being hit by his minions.",
+   "description": "Defeat Rasial, the First Necromancer, without being hit by his minions.",
    "members": true,
    "subcategory": "Rasial",
    "tier": "Elite",
    "points": 4,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3783",
    "name": "This Is Not True Power",
    "page": "This Is Not True Power",
-   "description": "Defeat Rasial, the First Necromancer without being hit by his 'Volley of Souls' attack.",
+   "description": "Defeat Rasial, the First Necromancer, without being hit by his 'Volley of Souls' attack.",
    "members": true,
    "subcategory": "Rasial",
    "tier": "Elite",
    "points": 4,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3784",
    "name": "Just Keep Running",
    "page": "Just Keep Running",
-   "description": "Defeat Rasial, the First Necromancer without being hit by his 'Finger of Death' attack in phase 4.",
+   "description": "Defeat Rasial, the First Necromancer, without being hit by his 'Finger of Death' attack in phase 4.",
    "members": true,
    "subcategory": "Rasial",
    "tier": "Elite",
    "points": 4,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3785",
@@ -20573,7 +20984,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": []
   },
   {
    "id": "3786",
@@ -20585,7 +20997,13 @@
    "tier": "Master",
    "points": 5,
    "bossId": "rasial-the-first-necromancer",
-   "logId": "rasial-the-first-necromancer"
+   "logId": "rasial-the-first-necromancer",
+   "requires": [
+    "3781",
+    "3782",
+    "3783",
+    "3784"
+   ]
   },
   {
    "id": "3787",
@@ -20597,7 +21015,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "3788",
@@ -20609,7 +21028,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "3789",
@@ -20621,7 +21041,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "3790",
@@ -20633,7 +21054,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "3791",
@@ -20645,7 +21067,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "3792",
@@ -20657,7 +21080,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "rex-matriarchs",
-   "logId": "rex-matriarchs"
+   "logId": "rex-matriarchs",
+   "requires": []
   },
   {
    "id": "3793",
@@ -20669,7 +21093,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3794",
@@ -20681,7 +21106,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3795",
@@ -20693,7 +21119,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3796",
@@ -20705,7 +21132,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3797",
@@ -20717,7 +21145,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3798",
@@ -20729,7 +21158,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3799",
@@ -20741,7 +21171,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3800",
@@ -20753,7 +21184,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3801",
@@ -20765,19 +21197,21 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3802",
-   "name": "T'is But a Flesh Wound",
-   "page": "T'is But a Flesh Wound",
+   "name": "'Tis But a Flesh Wound",
+   "page": "'Tis But a Flesh Wound",
    "description": "Defeat Barrows: Rise of the Six without anyone being hit by Guthan's 'Impale' attack.",
    "members": true,
    "subcategory": "Barrows: Rise of the Six",
    "tier": "Hard",
    "points": 3,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3803",
@@ -20789,7 +21223,15 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": [
+    "3797",
+    "3796",
+    "3798",
+    "3799",
+    "3800",
+    "3801"
+   ]
   },
   {
    "id": "3804",
@@ -20801,7 +21243,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "rise-of-the-six",
-   "logId": "rise-of-the-six"
+   "logId": "rise-of-the-six",
+   "requires": []
   },
   {
    "id": "3805",
@@ -20813,7 +21256,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3806",
@@ -20825,7 +21269,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3807",
@@ -20837,31 +21282,34 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3808",
    "name": "Target Practice",
    "page": "Target Practice",
-   "description": "Defeat Solak, Guardian of the Grove without letting any spore bombs hit the ground during his 'Earthen Seed' attack.",
+   "description": "Defeat Solak, Guardian of the Grove, without letting any spore bombs hit the ground during his 'Earthen Seed' attack.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3809",
    "name": "So-lacking any Lashers",
    "page": "So-lacking any Lashers",
-   "description": "Defeat Solak, Guardian of the Grove without letting any Volatile rootling transform into a Blightbound lasher.",
+   "description": "Defeat Solak, Guardian of the Grove, without letting any Volatile rootling transform into a Blightbound lasher.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3810",
@@ -20873,43 +21321,47 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3811",
    "name": "This Blight of Ours",
    "page": "This Blight of Ours",
-   "description": "Defeat Solak, Guardian of the Grove after siphoning all Blight from the Anima storm.",
+   "description": "Defeat Solak, Guardian of the Grove, after siphoning all Blight from the Anima storm.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3812",
    "name": "Spread the Blight",
    "page": "Spread the Blight",
-   "description": "Defeat Solak, Guardian of the Grove without anyone being hit by a Blight bomb.",
+   "description": "Defeat Solak, Guardian of the Grove, without anyone being hit by a Blight bomb.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3813",
    "name": "You Can't Siphon Me",
    "page": "You Can't Siphon Me",
-   "description": "Defeat Solak, Guardian of the Grove without anyone being hit by his 'Blight Siphon' attack.",
+   "description": "Defeat Solak, Guardian of the Grove, without anyone being hit by his 'Blight Siphon' attack.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3814",
@@ -20921,7 +21373,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3815",
@@ -20933,55 +21386,68 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": [
+    "3808",
+    "3809",
+    "3810",
+    "3811",
+    "3812",
+    "3813",
+    "3814"
+   ]
   },
   {
    "id": "3816",
    "name": "Cleansing is For the Weak",
    "page": "Cleansing is For the Weak",
-   "description": "Defeat Solak, Guardian of the Grove without anyone being cleansed by Merethiel.",
+   "description": "Defeat Solak, Guardian of the Grove, without anyone being cleansed by Merethiel.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3817",
    "name": "Blessing Denied",
    "page": "Blessing Denied",
-   "description": "Defeat Solak, Guardian of the Grove without anyone using the 'Nature's Blessing' action ability.",
+   "description": "Defeat Solak, Guardian of the Grove, without anyone using the 'Nature's Blessing' action ability.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3818",
    "name": "Riding the Anima-storm",
    "page": "Riding the Anima-storm",
-   "description": "Defeat Solak, Guardian of the Grove without anyone siphoning Blight from the Anima storm.",
+   "description": "Defeat Solak, Guardian of the Grove, without anyone siphoning Blight from the Anima storm.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3819",
    "name": "Green Thumb",
    "page": "Green Thumb",
-   "description": "Defeat Solak, Guardian of the Grove after letting all spore bombs hit the ground during his 'Earthen Seed' attack.",
+   "description": "Defeat Solak, Guardian of the Grove, after letting all spore bombs hit the ground during his 'Earthen Seed' attack.",
    "members": true,
    "subcategory": "Solak",
    "tier": "Elite",
    "points": 4,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3820",
@@ -20993,7 +21459,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3821",
@@ -21005,7 +21472,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3822",
@@ -21017,7 +21485,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3823",
@@ -21029,7 +21498,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": []
   },
   {
    "id": "3824",
@@ -21041,7 +21511,17 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "solak",
-   "logId": "solak"
+   "logId": "solak",
+   "requires": [
+    "3819",
+    "3820",
+    "3821",
+    "3818",
+    "3816",
+    "3817",
+    "3822",
+    "3823"
+   ]
   },
   {
    "id": "3825",
@@ -21053,7 +21533,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3826",
@@ -21065,7 +21546,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3827",
@@ -21077,7 +21559,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3828",
@@ -21089,7 +21572,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3829",
@@ -21101,19 +21585,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3830",
    "name": "Fonts of All Knowledge I",
    "page": "Fonts of All Knowledge I",
-   "description": "Defeat Telos, the Warden at 100% or higher enrage after charging and using all fonts in phase 5.",
+   "description": "Defeat Telos, the Warden, at 100% or higher enrage after charging and using all fonts in phase 5.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Elite",
    "points": 4,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3831",
@@ -21125,7 +21611,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3832",
@@ -21137,43 +21624,47 @@
    "tier": "Master",
    "points": 5,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3833",
    "name": "Telos About Your Streak II",
    "page": "Telos About Your Streak II",
-   "description": "Defeat Telos, the Warden for a 200 killstreak.",
+   "description": "Defeat Telos, the Warden, for a 200 killstreak.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3834",
    "name": "Unleash the Font",
    "page": "Unleash the Font",
-   "description": "Defeat Telos, the Warden at 4000% enrage after charging and using a font in phase 5.",
+   "description": "Defeat Telos, the Warden, at 4000% enrage after charging and using a font in phase 5.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3835",
    "name": "Reclaiming their Anima",
    "page": "Reclaiming their Anima",
-   "description": "Defeat Telos, the Warden at 4000% enrage after killing all anima-golems in phases 4 and 5.",
+   "description": "Defeat Telos, the Warden, at 4000% enrage after killing all anima-golems in phases 4 and 5.",
    "members": true,
    "subcategory": "Telos",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "telos",
-   "logId": "telos"
+   "logId": "telos",
+   "requires": []
   },
   {
    "id": "3836",
@@ -21185,7 +21676,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3837",
@@ -21197,7 +21689,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3838",
@@ -21209,7 +21702,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3839",
@@ -21221,7 +21715,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3840",
@@ -21233,7 +21728,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3841",
@@ -21245,7 +21741,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3842",
@@ -21257,7 +21754,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3843",
@@ -21269,7 +21767,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3844",
@@ -21281,7 +21780,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3845",
@@ -21293,7 +21793,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3846",
@@ -21305,19 +21806,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3847",
-   "name": "Lets Split Up",
-   "page": "Lets Split Up",
+   "name": "Let's Split Up",
+   "page": "Let's Split Up",
    "description": "Defeat Vorago without anyone being hit by his 'Teamsplit' attack during the 'Teamsplit' stage.",
    "members": true,
    "subcategory": "Vorago",
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3848",
@@ -21329,7 +21832,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3849",
@@ -21341,7 +21845,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3850",
@@ -21353,7 +21858,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3851",
@@ -21365,7 +21871,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3852",
@@ -21377,7 +21884,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3853",
@@ -21389,7 +21897,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3854",
@@ -21401,7 +21910,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3855",
@@ -21413,7 +21923,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3856",
@@ -21425,19 +21936,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3857",
-   "name": "Lets Stay Together",
-   "page": "Lets Stay Together",
+   "name": "Let's Stay Together",
+   "page": "Let's Stay Together",
    "description": "Defeat Vorago without anyone successfully hiding during the 'Teamsplit' attack.",
    "members": true,
    "subcategory": "Vorago",
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3858",
@@ -21449,7 +21962,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3859",
@@ -21461,7 +21975,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3860",
@@ -21473,7 +21988,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3861",
@@ -21485,7 +22001,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3862",
@@ -21497,7 +22014,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3863",
@@ -21509,7 +22027,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3864",
@@ -21521,7 +22040,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3865",
@@ -21533,7 +22053,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3866",
@@ -21545,7 +22066,19 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": [
+    "3842",
+    "3843",
+    "3852",
+    "3849",
+    "3850",
+    "3851",
+    "3847",
+    "3848",
+    "3844",
+    "3845"
+   ]
   },
   {
    "id": "3867",
@@ -21557,7 +22090,19 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": [
+    "3853",
+    "3854",
+    "3862",
+    "3859",
+    "3860",
+    "3861",
+    "3857",
+    "3858",
+    "3855",
+    "3856"
+   ]
   },
   {
    "id": "3868",
@@ -21569,7 +22114,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3869",
@@ -21581,7 +22127,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3870",
@@ -21593,7 +22140,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3871",
@@ -21605,7 +22153,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3873",
@@ -21617,7 +22166,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3874",
@@ -21629,7 +22179,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "vorago",
-   "logId": "vorago"
+   "logId": "vorago",
+   "requires": []
   },
   {
    "id": "3875",
@@ -21641,7 +22192,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3876",
@@ -21653,7 +22205,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3877",
@@ -21665,7 +22218,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "sanctum-guardian",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3878",
@@ -21677,7 +22231,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "masuta",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3879",
@@ -21689,7 +22244,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "masuta",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3880",
@@ -21701,7 +22257,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3881",
@@ -21713,7 +22270,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3882",
@@ -21725,7 +22283,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3883",
@@ -21737,7 +22296,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3884",
@@ -21749,7 +22309,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3885",
@@ -21761,7 +22322,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "seiryu",
-   "logId": "temple-of-aminishi"
+   "logId": "temple-of-aminishi",
+   "requires": []
   },
   {
    "id": "3886",
@@ -21773,7 +22335,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3887",
@@ -21785,7 +22348,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3888",
@@ -21797,7 +22361,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3889",
@@ -21809,7 +22374,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "astellarn",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3890",
@@ -21821,7 +22387,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3891",
@@ -21833,7 +22400,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3892",
@@ -21845,7 +22413,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3893",
@@ -21857,7 +22426,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3894",
@@ -21869,7 +22439,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "verak-lith",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3895",
@@ -21881,7 +22452,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3896",
@@ -21893,7 +22465,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3897",
@@ -21905,7 +22478,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3898",
@@ -21917,7 +22491,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3899",
@@ -21929,7 +22504,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3900",
@@ -21941,7 +22517,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "black-stone-dragon",
-   "logId": "dragonkin-laboratory"
+   "logId": "dragonkin-laboratory",
+   "requires": []
   },
   {
    "id": "3901",
@@ -21953,7 +22530,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3902",
@@ -21965,7 +22543,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3903",
@@ -21977,7 +22556,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3904",
@@ -21989,7 +22569,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3905",
@@ -22001,7 +22582,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "crassian-leviathan",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3906",
@@ -22013,7 +22595,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3907",
@@ -22025,7 +22608,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3908",
@@ -22037,7 +22621,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "taraket",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3909",
@@ -22049,7 +22634,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3910",
@@ -22061,7 +22647,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3911",
@@ -22073,7 +22660,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3912",
@@ -22085,7 +22673,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3913",
@@ -22097,7 +22686,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3914",
@@ -22109,7 +22699,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3915",
@@ -22121,7 +22712,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3916",
@@ -22133,7 +22725,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3917",
@@ -22145,7 +22738,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "ambassador",
-   "logId": "the-shadow-reef"
+   "logId": "the-shadow-reef",
+   "requires": []
   },
   {
    "id": "3918",
@@ -22157,7 +22751,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3919",
@@ -22169,7 +22764,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3920",
@@ -22181,7 +22777,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3921",
@@ -22193,7 +22790,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3922",
@@ -22205,7 +22803,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3923",
@@ -22217,7 +22816,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3924",
@@ -22229,7 +22829,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3925",
@@ -22241,7 +22842,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3926",
@@ -22253,7 +22855,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3927",
@@ -22265,7 +22868,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3928",
@@ -22277,7 +22881,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3929",
@@ -22289,7 +22894,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3930",
@@ -22301,7 +22907,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "zemouregal-vorkath",
-   "logId": "zemouregal-vorkath"
+   "logId": "zemouregal-vorkath",
+   "requires": []
   },
   {
    "id": "3931",
@@ -22313,7 +22920,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3932",
@@ -22325,7 +22933,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3933",
@@ -22337,7 +22946,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3934",
@@ -22349,7 +22959,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3935",
@@ -22361,7 +22972,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3936",
@@ -22373,7 +22985,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3937",
@@ -22385,7 +22998,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3938",
@@ -22397,7 +23011,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "general-graardor",
-   "logId": "general-graardor"
+   "logId": "general-graardor",
+   "requires": []
   },
   {
    "id": "3939",
@@ -22409,7 +23024,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "3940",
@@ -22421,7 +23037,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "3941",
@@ -22433,7 +23050,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "3942",
@@ -22445,7 +23063,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "3943",
@@ -22457,7 +23076,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "3944",
@@ -22469,7 +23089,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kreearra",
-   "logId": "kreearra"
+   "logId": "kreearra",
+   "requires": []
   },
   {
    "id": "3945",
@@ -22481,7 +23102,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3946",
@@ -22493,7 +23115,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3947",
@@ -22505,7 +23128,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3948",
@@ -22517,7 +23141,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3949",
@@ -22529,7 +23154,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3950",
@@ -22541,7 +23167,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3951",
@@ -22553,7 +23180,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kril-tsutsaroth",
-   "logId": "kril-tsutsaroth"
+   "logId": "kril-tsutsaroth",
+   "requires": []
   },
   {
    "id": "3952",
@@ -22565,7 +23193,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "3953",
@@ -22577,7 +23206,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "3954",
@@ -22589,7 +23219,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "3955",
@@ -22601,7 +23232,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "3956",
@@ -22613,7 +23245,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "commander-zilyana",
-   "logId": "commander-zilyana"
+   "logId": "commander-zilyana",
+   "requires": []
   },
   {
    "id": "3957",
@@ -22625,7 +23258,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "3958",
@@ -22637,7 +23271,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "3959",
@@ -22649,7 +23284,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "3960",
@@ -22661,7 +23297,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "3961",
@@ -22673,7 +23310,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "3962",
@@ -22685,7 +23323,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "gregorovic",
-   "logId": "gregorovic"
+   "logId": "gregorovic",
+   "requires": []
   },
   {
    "id": "3963",
@@ -22697,7 +23336,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3964",
@@ -22709,7 +23349,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3965",
@@ -22721,7 +23362,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3966",
@@ -22733,7 +23375,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3967",
@@ -22745,7 +23388,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3968",
@@ -22757,7 +23401,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3969",
@@ -22769,7 +23414,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3970",
@@ -22781,7 +23427,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "helwyr",
-   "logId": "helwyr"
+   "logId": "helwyr",
+   "requires": []
   },
   {
    "id": "3971",
@@ -22793,7 +23440,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3972",
@@ -22805,7 +23453,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3973",
@@ -22817,7 +23466,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3974",
@@ -22829,7 +23479,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3975",
@@ -22841,7 +23492,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3976",
@@ -22853,7 +23505,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3977",
@@ -22865,7 +23518,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3978",
@@ -22877,7 +23531,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3979",
@@ -22889,7 +23544,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "twin-furies",
-   "logId": "twin-furies"
+   "logId": "twin-furies",
+   "requires": []
   },
   {
    "id": "3980",
@@ -22901,7 +23557,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "3981",
@@ -22913,7 +23570,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "3982",
@@ -22925,7 +23583,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "3983",
@@ -22937,7 +23596,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "3984",
@@ -22949,7 +23609,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vindicta-gorvek",
-   "logId": "vindicta-gorvek"
+   "logId": "vindicta-gorvek",
+   "requires": []
   },
   {
    "id": "3986",
@@ -22961,7 +23622,19 @@
    "tier": "Master",
    "points": 5,
    "bossId": "raid-liberation-of-mazcab",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": [
+    "1762",
+    "1765",
+    "1763",
+    "1761",
+    "1764",
+    "1774",
+    "1775",
+    "1776",
+    "1773",
+    "1777"
+   ]
   },
   {
    "id": "3987",
@@ -22973,7 +23646,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "3988",
@@ -22985,7 +23659,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "3989",
@@ -22997,7 +23672,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "3990",
@@ -23009,7 +23685,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "3991",
@@ -23021,7 +23698,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "beastmaster-durzag",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "3992",
@@ -23033,7 +23711,12 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "boss-dungeon-sanctum-of-rebirth",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "4026",
+    "4002",
+    "4015"
+   ]
   },
   {
    "id": "3993",
@@ -23045,7 +23728,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3994",
@@ -23057,19 +23741,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3995",
    "name": "Kezalam (HM) Elite Speed Killer",
    "page": "Kezalam (HM) Elite Speed Killer",
-   "description": "Defeat Kezalam, the Wanderer in hard mode in less than 04:00.",
+   "description": "Defeat Kezalam, the Wanderer, in hard mode in less than 04:00.",
    "members": true,
    "subcategory": "Kezalam",
    "tier": "Elite",
    "points": 4,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3996",
@@ -23081,67 +23767,78 @@
    "tier": "Master",
    "points": 5,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3997",
    "name": "In and Out",
    "page": "In and Out",
-   "description": "Defeat Kezalam, the Wanderer without being hit by her 'Sanctum Blast' attack.",
+   "description": "Defeat Kezalam, the Wanderer, without being hit by her 'Sanctum Blast' attack.",
    "members": true,
    "subcategory": "Kezalam",
    "tier": "Elite",
    "points": 4,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3998",
    "name": "Caged Souls",
    "page": "Caged Souls",
-   "description": "Defeat Kezalam, the Wanderer without being hit by her 'Soul Bomb' attack.",
+   "description": "Defeat Kezalam, the Wanderer, without being hit by her 'Soul Bomb' attack.",
    "members": true,
    "subcategory": "Kezalam",
    "tier": "Hard",
    "points": 3,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "3999",
    "name": "Scarab Infestation",
    "page": "Scarab Infestation",
-   "description": "Defeat Kezalam, the Wanderer without letting any Volatile scarab akh explode.",
+   "description": "Defeat Kezalam, the Wanderer, without letting any Volatile scarab akh explode.",
    "members": true,
    "subcategory": "Kezalam",
    "tier": "Hard",
    "points": 3,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4000",
    "name": "Tormenting the Obelisk",
    "page": "Tormenting the Obelisk",
-   "description": "Defeat Kezalam, the Wanderer after destroying each Moonstone obelisk before she finishes charging her attack.",
+   "description": "Defeat Kezalam, the Wanderer, after destroying each Moonstone obelisk before she finishes charging her attack.",
    "members": true,
    "subcategory": "Kezalam",
    "tier": "Elite",
    "points": 4,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4001",
    "name": "Kezalam, the Wanderer (perfect)",
    "page": "Kezalam, the Wanderer (perfect)",
-   "description": "Defeat Kezalam, the Wanderer without being resurrected while completing the listed achievements.",
+   "description": "Defeat Kezalam, the Wanderer, without being resurrected while completing the listed achievements.",
    "members": true,
    "subcategory": "Kezalam",
    "tier": "Elite",
    "points": 4,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "3997",
+    "3998",
+    "4000",
+    "3999"
+   ]
   },
   {
    "id": "4002",
@@ -23153,7 +23850,13 @@
    "tier": "Master",
    "points": 5,
    "bossId": "kezalam",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "3997",
+    "3998",
+    "4000",
+    "3999"
+   ]
   },
   {
    "id": "4003",
@@ -23165,7 +23868,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4004",
@@ -23177,7 +23881,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4005",
@@ -23189,7 +23894,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4006",
@@ -23201,67 +23907,73 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4007",
    "name": "Nakatra (HM) Grandmaster Speed Killer",
    "page": "Nakatra (HM) Grandmaster Speed Killer",
-   "description": "Defeat Nakatra, Devourer Eternal in hard mode in less than 02:24.",
+   "description": "Defeat Nakatra, Devourer Eternal, in hard mode in less than 02:24.",
    "members": true,
    "subcategory": "Nakatra",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4008",
    "name": "Too Hot To Touch",
    "page": "Too Hot To Touch",
-   "description": "Defeat Nakatra, Devourer Eternal without being hit by her 'Soulfire' attack.",
+   "description": "Defeat Nakatra, Devourer Eternal, without being hit by her 'Soulfire' attack.",
    "members": true,
    "subcategory": "Nakatra",
    "tier": "Hard",
    "points": 3,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4009",
    "name": "The Symbols, What Do They Mean?!",
    "page": "The Symbols, What Do They Mean?!",
-   "description": "Defeat Nakatra, Devourer Eternal without being hit by her 'Sanctum Hieroglyphs' attack.",
+   "description": "Defeat Nakatra, Devourer Eternal, without being hit by her 'Sanctum Hieroglyphs' attack.",
    "members": true,
    "subcategory": "Nakatra",
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4010",
    "name": "Dealing with Scarabs",
    "page": "Dealing with Scarabs",
-   "description": "Defeat Nakatra, Devourer Eternal without letting any Corrupted scarab healer reach her or Volatile scarab akh explode.",
+   "description": "Defeat Nakatra, Devourer Eternal, without letting any Corrupted scarab healer reach her or Volatile scarab akh explode.",
    "members": true,
    "subcategory": "Nakatra",
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4011",
    "name": "It's Coarse and Rough and Irritating",
    "page": "It's Coarse and Rough and Irritating",
-   "description": "Defeat Nakatra, Devourer Eternal without being sent to the Shadowsands more than once.",
+   "description": "Defeat Nakatra, Devourer Eternal, without being sent to the Shadowsands more than once.",
    "members": true,
    "subcategory": "Nakatra",
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4012",
@@ -23273,7 +23985,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4013",
@@ -23285,19 +23998,26 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4014",
    "name": "Nakatra, Devourer Eternal (perfect)",
    "page": "Nakatra, Devourer Eternal (perfect)",
-   "description": "Defeat Nakatra, Devourer Eternal without being resurrected while completing the listed achievements.",
+   "description": "Defeat Nakatra, Devourer Eternal, without being resurrected while completing the listed achievements.",
    "members": true,
    "subcategory": "Nakatra",
    "tier": "Elite",
    "points": 4,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "4008",
+    "4009",
+    "4010",
+    "4011"
+   ]
   },
   {
    "id": "4015",
@@ -23309,7 +24029,13 @@
    "tier": "Master",
    "points": 5,
    "bossId": "nakatra",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "4008",
+    "4009",
+    "4010",
+    "4011"
+   ]
   },
   {
    "id": "4016",
@@ -23321,7 +24047,8 @@
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4017",
@@ -23333,19 +24060,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4018",
    "name": "Vermyx (HM) Elite Speed Killer",
    "page": "Vermyx (HM) Elite Speed Killer",
-   "description": "Defeat Vermyx, Brood Mother in hard mode in less than 02:30.",
+   "description": "Defeat Vermyx, Brood Mother, in hard mode in less than 02:30.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Elite",
    "points": 4,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4019",
@@ -23357,79 +24086,92 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4020",
    "name": "Bad Breath Day",
    "page": "Bad Breath Day",
-   "description": "Defeat Vermyx, Brood Mother without being hit by her 'Wyrmfire' attack.",
+   "description": "Defeat Vermyx, Brood Mother, without being hit by her 'Wyrmfire' attack.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4021",
    "name": "Moonstone Malady",
    "page": "Moonstone Malady",
-   "description": "Defeat Vermyx, Brood Mother without being hit by her 'Moonstone Shard' attack.",
+   "description": "Defeat Vermyx, Brood Mother, without being hit by her 'Moonstone Shard' attack.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4022",
    "name": "Soulely a distraction",
    "page": "Soulely a distraction",
-   "description": "Defeat Vermyx, Brood Mother after redirecting all souls.",
+   "description": "Defeat Vermyx, Brood Mother, after redirecting all souls.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4023",
    "name": "Healing for Days",
    "page": "Healing for Days",
-   "description": "Defeat Vermyx, Brood Mother without letting any Corrupted scarab healer reach her.",
+   "description": "Defeat Vermyx, Brood Mother, without letting any Corrupted scarab healer reach her.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4024",
    "name": "Soul Problem",
    "page": "Soul Problem",
-   "description": "Defeat Vermyx, Brood Mother without being hit by her 'Soul Bomb' attack.",
+   "description": "Defeat Vermyx, Brood Mother, without being hit by her 'Soul Bomb' attack.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Hard",
    "points": 3,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": []
   },
   {
    "id": "4025",
    "name": "Vermyx, Brood Mother (perfect)",
    "page": "Vermyx, Brood Mother (perfect)",
-   "description": "Defeat Vermyx, Brood Mother without being resurrected while completing the listed achievements.",
+   "description": "Defeat Vermyx, Brood Mother, without being resurrected while completing the listed achievements.",
    "members": true,
    "subcategory": "Vermyx",
    "tier": "Elite",
    "points": 4,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "4020",
+    "4021",
+    "4022",
+    "4023",
+    "4024"
+   ]
   },
   {
    "id": "4026",
@@ -23441,7 +24183,14 @@
    "tier": "Master",
    "points": 5,
    "bossId": "vermyx",
-   "logId": "sanctum-of-rebirth"
+   "logId": "sanctum-of-rebirth",
+   "requires": [
+    "4020",
+    "4021",
+    "4022",
+    "4023",
+    "4024"
+   ]
   },
   {
    "id": "4027",
@@ -23453,7 +24202,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "4028",
@@ -23465,7 +24215,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "4029",
@@ -23477,7 +24228,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "4030",
@@ -23489,7 +24241,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "yakamaru",
-   "logId": "liberation-of-mazcab"
+   "logId": "liberation-of-mazcab",
+   "requires": []
   },
   {
    "id": "4047",
@@ -23501,7 +24254,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4052",
@@ -23513,19 +24267,21 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4057",
    "name": "Can't Stop Me Meow I",
    "page": "Can't Stop Me Meow I",
-   "description": "Defeat Amascut, the Devourer at 500% enrage. (X/500)",
+   "description": "Defeat Amascut, the Devourer, at 500% enrage. (X/500)",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4060",
@@ -23537,19 +24293,21 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4061",
    "name": "Can't Stop Me Meow V",
    "page": "Can't Stop Me Meow V",
-   "description": "Defeat Amascut, the Devourer at 4000% enrage. (X/4,000)",
+   "description": "Defeat Amascut, the Devourer, at 4000% enrage. (X/4,000)",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4823",
@@ -23561,7 +24319,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4824",
@@ -23573,7 +24332,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4825",
@@ -23585,31 +24345,34 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4826",
    "name": "Four Times The Fun",
    "page": "Four Times The Fun",
-   "description": "Defeat Amascut, the Devourer after intercepting her attack on all four of the Menaphite altars at once in phase 5.",
+   "description": "Defeat Amascut, the Devourer, after intercepting her attack on all four of the Menaphite altars at once in phase 5.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4827",
    "name": "Missing Mandibles",
    "page": "Missing Mandibles",
-   "description": "Defeat Amascut, the Devourer in enrage mode without anyone allowing any Volatile scarab akh to spawn.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without anyone allowing any Volatile scarab akh to spawn.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4828",
@@ -23621,31 +24384,34 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4829",
    "name": "Step aside, Scarab",
    "page": "Step aside, Scarab",
-   "description": "Defeat Amascut, the Devourer in enrage mode without anyone taking damage from Volatile scarab akh and Explosive scarab akh.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without anyone taking damage from Volatile scarab akh and Explosive scarab akh.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4830",
    "name": "Akh Away Quickly",
    "page": "Akh Away Quickly",
-   "description": "Defeat Amascut, the Devourer in enrage mode without anyone taking damage from Gorilla Akh and without reflecting damage from Modest Crocodiles.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without anyone taking damage from Gorilla Akh and without reflecting damage from Modest Crocodiles.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4831",
@@ -23657,7 +24423,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4832",
@@ -23669,43 +24436,47 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4833",
    "name": "Protector of the Sun God",
    "page": "Protector of the Sun God",
-   "description": "Defeat Amascut, the Devourer in enrage mode without allowing Tumeken to be damaged during phase 5.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without allowing Tumeken to be damaged during phase 5.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4834",
    "name": "No More Tears",
    "page": "No More Tears",
-   "description": "Defeat Amascut, the Devourer in enrage mode without allowing any Engulfing shadow tears to explode.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without allowing any Engulfing shadow tears to explode.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4835",
    "name": "Menaphiting My Way Through This",
    "page": "Menaphiting My Way Through This",
-   "description": "Defeat Amascut, the Devourer in enrage mode without failing her 'Altar Strike' attack in phase 7.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without failing her 'Altar Strike' attack in phase 7.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4836",
@@ -23717,31 +24488,42 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": [
+    "4828",
+    "4829",
+    "4830",
+    "4832",
+    "4833",
+    "4834",
+    "4835"
+   ]
   },
   {
    "id": "4837",
    "name": "Scabaras Would Be Proud",
    "page": "Scabaras Would Be Proud",
-   "description": "Defeat Amascut, the Devourer in enrage mode without stopping any Scarabs from spawning.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without stopping any Scarabs from spawning.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4838",
    "name": "In a While, Crocodile",
    "page": "In a While, Crocodile",
-   "description": "Defeat Amascut, the Devourer in enrage mode without anyone defeating any Modest crocodile demons.",
+   "description": "Defeat Amascut, the Devourer, in enrage mode without anyone defeating any Modest crocodile demons.",
    "members": true,
    "subcategory": "Amascut",
    "tier": "Elite",
    "points": 4,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4839",
@@ -23753,7 +24535,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4840",
@@ -23765,7 +24548,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4841",
@@ -23777,7 +24561,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4842",
@@ -23789,7 +24574,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4843",
@@ -23801,7 +24587,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": []
   },
   {
    "id": "4844",
@@ -23813,7 +24600,14 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "amascut-the-devourer",
-   "logId": "amascut-the-devourer"
+   "logId": "amascut-the-devourer",
+   "requires": [
+    "4837",
+    "4838",
+    "4839",
+    "4840",
+    "4841"
+   ]
   },
   {
    "id": "4872",
@@ -23825,7 +24619,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "flesh-hatcher-mhekarnahz",
-   "logId": "flesh-hatcher-mhekarnahz"
+   "logId": "flesh-hatcher-mhekarnahz",
+   "requires": []
   },
   {
    "id": "4897",
@@ -23837,7 +24632,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "ivar-king-of-bones",
-   "logId": "ivar-king-of-bones"
+   "logId": "ivar-king-of-bones",
+   "requires": []
   },
   {
    "id": "4901",
@@ -23849,7 +24645,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "ivar-king-of-bones",
-   "logId": "ivar-king-of-bones"
+   "logId": "ivar-king-of-bones",
+   "requires": []
   },
   {
    "id": "4907",
@@ -23861,7 +24658,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "silverquill-the-dreadhog",
-   "logId": "silverquill-the-dreadhog"
+   "logId": "silverquill-the-dreadhog",
+   "requires": []
   },
   {
    "id": "4911",
@@ -23873,7 +24671,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "silverquill-the-dreadhog",
-   "logId": "silverquill-the-dreadhog"
+   "logId": "silverquill-the-dreadhog",
+   "requires": []
   },
   {
    "id": "4912",
@@ -23885,7 +24684,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "silverquill-the-dreadhog",
-   "logId": "silverquill-the-dreadhog"
+   "logId": "silverquill-the-dreadhog",
+   "requires": []
   },
   {
    "id": "5103",
@@ -23897,7 +24697,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5108",
@@ -23909,7 +24710,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5113",
@@ -23921,7 +24723,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5116",
@@ -23933,7 +24736,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5117",
@@ -23945,7 +24749,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5120",
@@ -23957,7 +24762,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "flesh-hatcher-mhekarnahz",
-   "logId": "flesh-hatcher-mhekarnahz"
+   "logId": "flesh-hatcher-mhekarnahz",
+   "requires": []
   },
   {
    "id": "5121",
@@ -23969,7 +24775,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "flesh-hatcher-mhekarnahz",
-   "logId": "flesh-hatcher-mhekarnahz"
+   "logId": "flesh-hatcher-mhekarnahz",
+   "requires": []
   },
   {
    "id": "5122",
@@ -23981,7 +24788,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "flesh-hatcher-mhekarnahz",
-   "logId": "flesh-hatcher-mhekarnahz"
+   "logId": "flesh-hatcher-mhekarnahz",
+   "requires": []
   },
   {
    "id": "5123",
@@ -23993,7 +24801,8 @@
    "tier": "Easy",
    "points": 1,
    "bossId": "flesh-hatcher-mhekarnahz",
-   "logId": "flesh-hatcher-mhekarnahz"
+   "logId": "flesh-hatcher-mhekarnahz",
+   "requires": []
   },
   {
    "id": "5124",
@@ -24005,7 +24814,8 @@
    "tier": "Medium",
    "points": 2,
    "bossId": "flesh-hatcher-mhekarnahz",
-   "logId": "flesh-hatcher-mhekarnahz"
+   "logId": "flesh-hatcher-mhekarnahz",
+   "requires": []
   },
   {
    "id": "5125",
@@ -24017,7 +24827,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5127",
@@ -24029,43 +24840,47 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5128",
-   "name": "Some Stacks Short of a Dozen",
-   "page": "Some Stacks Short of a Dozen",
-   "description": "Defeat the Ghrazi Blood Knights without anyone gaining more than 12 Blood Challenge or Crimson Lament stacks in duo mode at 1,000% or higher enrage.",
+   "name": "Third Time's the Harm",
+   "page": "Third Time's the Harm",
+   "description": "Defeat the Ghrazi Blood Knights without anyone gaining more than 2 Blood Challenge or Crimson Lament stacks in duo mode at 1000% or higher enrage.",
    "members": true,
    "subcategory": "Ghrazi Blood Knights",
    "tier": "Master",
    "points": 5,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5129",
    "name": "Just the Right Distance",
    "page": "Just the Right Distance",
-   "description": "Defeat the Ghrazi Blood Knights without anyone leaving the optimal Blood Bomb bounce distance at 2,000% or higher enrage.",
+   "description": "Defeat the Ghrazi Blood Knights without anyone leaving the optimal Blood Bomb bounce distance at 2000% or higher enrage.",
    "members": true,
    "subcategory": "Ghrazi Blood Knights",
    "tier": "Master",
    "points": 5,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5130",
    "name": "Long-Distance Relationship",
    "page": "Long-Distance Relationship",
-   "description": "Defeat the Ghrazi Blood Knights while being at least 10 tiles apart for every Blood Bomb bounce at 2,000% or higher enrage.",
+   "description": "Defeat the Ghrazi Blood Knights while being at least 10 tiles apart for every Blood Bomb bounce at 2000% or higher enrage.",
    "members": true,
    "subcategory": "Ghrazi Blood Knights",
    "tier": "Master",
    "points": 5,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5131",
@@ -24077,7 +24892,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5132",
@@ -24089,7 +24905,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5133",
@@ -24101,7 +24918,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5134",
@@ -24113,7 +24931,14 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": [
+    "5131",
+    "5132",
+    "5128",
+    "5129",
+    "5133"
+   ]
   },
   {
    "id": "5135",
@@ -24125,7 +24950,13 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": [
+    "5130",
+    "5139",
+    "5127",
+    "5125"
+   ]
   },
   {
    "id": "5136",
@@ -24137,7 +24968,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5137",
@@ -24149,7 +24981,8 @@
    "tier": "Master",
    "points": 5,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5138",
@@ -24161,7 +24994,8 @@
    "tier": "Grandmaster",
    "points": 6,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   },
   {
    "id": "5139",
@@ -24173,7 +25007,8 @@
    "tier": "Elite",
    "points": 4,
    "bossId": "the-ghrazi-blood-knights",
-   "logId": "the-ghrazi-blood-knights"
+   "logId": "the-ghrazi-blood-knights",
+   "requires": []
   }
  ]
 }

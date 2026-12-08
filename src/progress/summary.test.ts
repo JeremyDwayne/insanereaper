@@ -26,6 +26,7 @@ const task = (id: string, bossId: string, tier: Tier, logId = bossId): Task => (
   tier,
   points: POINTS[tier],
   members: true,
+  requires: [],
 })
 
 const catalogue: Catalogue = {

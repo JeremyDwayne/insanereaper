@@ -15,6 +15,7 @@ const task = (id: string, tier: Tier, points: number) => ({
   tier,
   points,
   members: true,
+  requires: [],
 })
 const drops = ['a', 'b', 'c']
 const catalogue: Catalogue = {

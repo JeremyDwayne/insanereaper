@@ -56,6 +56,8 @@ const Task = type({
   tier: Tier,
   points: 'number.integer',
   members: 'boolean',
+  /** Ids of the tasks this one lists as requirements of the same kill, in wiki order. */
+  requires: 'string[]',
 })
 
 /** `bosses` are in the game's combat achievement list order; `logs` in its drop log order. */
