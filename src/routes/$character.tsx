@@ -9,6 +9,7 @@ import { BossPanel } from '#/components/BossPanel.tsx'
 import { CopyLink, Header, HeaderButton } from '#/components/Header.tsx'
 import { DownloadIcon } from '#/components/icons.tsx'
 import { Meter } from '#/components/Meter.tsx'
+import { ReaperTask } from '#/components/ReaperTask.tsx'
 import { Search } from '#/components/Search.tsx'
 import { TierView } from '#/components/TierView.tsx'
 import { CharacterNotice, WaitingReview } from '#/components/Waiting.tsx'
@@ -229,6 +230,7 @@ function Profile() {
               ))}
             </select>
           </label>
+          <ReaperTask progress={progress} slug={data.slug} />
         </div>
 
         {sort === 'tier' ? (
