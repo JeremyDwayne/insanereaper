@@ -108,7 +108,8 @@ function Reel({ progress, slug, close }: { progress: Progress; slug: string; clo
       later(BURST_MS, () => setBurst(null))
     })
   }
-  const spinning = spin.moving && !spin.landed
+  // Spin stays off until the reel is back in the second copy, or the next spin would start from the end of the strip.
+  const spinning = spin.moving
   const picked = spin.landed ? tasks[spin.at % n] : undefined
 
   return (
@@ -171,7 +172,7 @@ function Reel({ progress, slug, close }: { progress: Progress; slug: string; clo
               disabled={spinning}
               className="min-h-11 min-w-40 cursor-pointer rounded bg-gold px-5 font-extrabold text-[15px] text-on-gold disabled:cursor-default"
             >
-              {spinning ? 'Spinning' : picked ? 'Spin again' : 'Spin'}
+              {picked ? 'Spin again' : spinning ? 'Spinning' : 'Spin'}
             </button>
             <div aria-live="polite" className="flex flex-wrap items-baseline gap-2.5">
               {picked && (
