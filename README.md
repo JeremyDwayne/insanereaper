@@ -4,6 +4,8 @@ A RuneScape 3 tracker for The Insane Reaper: every drop and pet in the 49 boss c
 
 Sign in with an emailed code, claim your character, and tick drops and achievements. Every profile is public at `insanereaper.com/<name>` and exports to xlsx.
 
+A profile's Reaper task button suggests the log with the fewest expected kills to get every missing drop, from the wiki's drop rates, and spins a reel for a random unfinished log.
+
 ## Run it locally
 
 Needs Node 24 or newer and pnpm.

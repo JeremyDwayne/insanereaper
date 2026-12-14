@@ -100,6 +100,20 @@ export const LeaderIcon = (p: IconProps) => (
   </Icon>
 )
 
+/** Opens the Reaper task reel. */
+export const WheelIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" />
+  </Icon>
+)
+
+export const CloseIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+  </Icon>
+)
+
 /** Opens a row's actions. */
 export const DotsIcon = (p: IconProps) => (
   <Icon {...p}>
